@@ -4,6 +4,7 @@ import time
 import pytest
 import requests
 import re
+from selenium.common.exceptions import TimeoutException
 from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
@@ -91,7 +92,13 @@ def entrar_como(driver, cred):
 def buscar_paciente(driver, rut):
     driver.get(f"{BASE_URL}/pacientes")
     xp_campo = "//input[@placeholder='Ej: 12.345.678-9']"
-    WebDriverWait(driver, 20).until(EC.element_to_be_clickable((By.XPATH, xp_campo)))
+    try:
+        WebDriverWait(driver, 20).until(EC.element_to_be_clickable((By.XPATH, xp_campo)))
+    except TimeoutException:
+        capturar(driver, "DIAG_sin_campo_rut")
+        print("URL:", driver.current_url)
+        print("BODY:", driver.find_element(By.TAG_NAME, "body").text[:400])
+        raise
     solo_digitos = lambda s: re.sub(r"[^0-9Kk]", "", s or "")
     for _ in range(8):
         campo = driver.find_element(By.XPATH, xp_campo)

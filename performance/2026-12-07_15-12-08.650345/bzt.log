@@ -1,0 +1,62 @@
+[2026-12-07 15:12:08,351 INFO root] Taurus CLI Tool v1.17.4
+[2026-12-07 15:12:08,352 DEBUG root] Build: 14944 Fri Nov 20 07:32:37 UTC 2026
+[2026-12-07 15:12:08,352 DEBUG root] Extended git info:  88390a12 Release 1.17.4
+[2026-12-07 15:12:08,352 DEBUG root] Command-line options: {'log': 'C:\\Users\\oriss\\AppData\\Local\\Temp\\bzt_gq3kxi6l.log', 'option': None, 'quiet': None, 'verbose': None, 'no_system_configs': None, 'aliases': ['lint']}
+[2026-12-07 15:12:08,352 DEBUG root] Python: CPython 3.13.7
+[2026-12-07 15:12:08,353 DEBUG root] OS: uname_result(system='Windows', node='oriana', release='11', version='10.0.26300', machine='AMD64')
+[2026-12-07 15:12:08,353 DEBUG root] Path to interpreter: C:\Users\oriss\AppData\Local\Programs\Python\Python313\python.exe
+[2026-12-07 15:12:08,353 DEBUG root] Path to packages: ['C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\bzt.exe', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\python313.zip', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\DLLs', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313', 'C:\\Users\\oriss\\AppData\\Roaming\\Python\\Python313\\site-packages', 'C:\\Users\\oriss\\AppData\\Roaming\\Python\\Python313\\site-packages\\win32', 'C:\\Users\\oriss\\AppData\\Roaming\\Python\\Python313\\site-packages\\win32\\lib', 'C:\\Users\\oriss\\AppData\\Roaming\\Python\\Python313\\site-packages\\Pythonwin', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\setuptools\\_vendor']
+[2026-12-07 15:12:08,365 DEBUG root] Default python: C:\Users\oriss\AppData\Local\Programs\Python\Python313\python.EXE
+[2026-12-07 15:12:08,387 DEBUG root] Default python3: C:\Users\oriss\AppData\Local\Microsoft\WindowsApps\python3.EXE
+[2026-12-07 15:12:08,388 DEBUG root] Using personal config: C:\Users\oriss\.bzt-rc
+[2026-12-07 15:12:08,389 INFO root] Starting with configs: ['C:\\Users\\oriss\\.bzt-rc', 'taurus.yml']
+[2026-12-07 15:12:08,390 INFO Engine] Configuring...
+[2026-12-07 15:12:08,577 DEBUG Engine] Base configs list: ['C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\resources/10-base-config.yml']
+[2026-12-07 15:12:08,577 DEBUG Engine.Configuration] Configs: ['C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\resources/10-base-config.yml']
+[2026-12-07 15:12:08,579 DEBUG Engine.Configuration] Reading C:\Users\oriss\AppData\Local\Programs\Python\Python313\Lib\site-packages\bzt\resources/10-base-config.yml as YAML
+[2026-12-07 15:12:08,596 DEBUG Engine] User configs list: ['C:\\Users\\oriss\\.bzt-rc', 'taurus.yml']
+[2026-12-07 15:12:08,596 DEBUG Engine.Configuration] Configs: ['C:\\Users\\oriss\\.bzt-rc', 'taurus.yml']
+[2026-12-07 15:12:08,598 DEBUG Engine.Configuration] Reading C:\Users\oriss\.bzt-rc as YAML
+[2026-12-07 15:12:08,602 DEBUG Engine.Configuration] Reading taurus.yml as YAML
+[2026-12-07 15:12:08,621 DEBUG Engine.Configuration] Configs: ['C:\\Users\\oriss\\.bzt-rc', 'taurus.yml']
+[2026-12-07 15:12:08,622 DEBUG Engine.Configuration] Reading C:\Users\oriss\.bzt-rc as YAML
+[2026-12-07 15:12:08,626 DEBUG Engine.Configuration] Reading taurus.yml as YAML
+[2026-12-07 15:12:08,647 INFO HTTPClient] Proxy settings not set
+[2026-12-07 15:12:08,650 DEBUG Engine] Requesting updates info: https://gettaurus.org/updates/?version=1.17.4&installID=windows-c13e6032bc6e
+[2026-12-07 15:12:08,650 INFO Engine] Artifacts dir: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345
+[2026-12-07 15:12:08,650 DEBUG HTTPClient] Making HTTP request GET https://gettaurus.org/updates/?version=1.17.4&installID=windows-c13e6032bc6e
+[2026-12-07 15:12:08,653 DEBUG urllib3.connectionpool] Starting new HTTPS connection (1): gettaurus.org:443
+[2026-12-07 15:12:08,653 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\effective
+[2026-12-07 15:12:08,657 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\effective.yml
+[2026-12-07 15:12:08,696 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\effective.json
+[2026-12-07 15:12:08,697 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\merged.yml
+[2026-12-07 15:12:08,699 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\merged.yml
+[2026-12-07 15:12:08,711 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\merged.json
+[2026-12-07 15:12:08,713 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\merged.json
+[2026-12-07 15:12:08,714 DEBUG Engine] Add existing artifact (move=False): C:\Users\oriss\.bzt-rc
+[2026-12-07 15:12:08,714 DEBUG Engine] Copying C:\Users\oriss\.bzt-rc to C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\.bzt-rc
+[2026-12-07 15:12:08,716 DEBUG Engine] Add existing artifact (move=False): taurus.yml
+[2026-12-07 15:12:08,717 DEBUG Engine] Copying taurus.yml to C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\taurus.yml
+[2026-12-07 15:12:08,719 DEBUG Engine] Set PYTHONPATH to :
+	CURRENT: '' +
+	TEMP: 'C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\python-packages\3.13.7' +
+	USER: 'C:\Users\oriss\.bzt\python-packages\3.13.7'
+[2026-12-07 15:12:08,720 DEBUG Engine] Content of user packages dir: []
+[2026-12-07 15:12:08,721 DEBUG Engine] OS env: OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
+[2026-12-07 15:12:08,721 DEBUG Engine] OS env: TAURUS_ARTIFACTS_DIR=C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345
+[2026-12-07 15:12:08,721 DEBUG root] Closing log handler: C:\Users\oriss\AppData\Local\Temp\bzt_gq3kxi6l.log
+[2026-12-07 15:12:08,724 DEBUG root] Switched writing logs to C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\bzt.log
+[2026-12-07 15:12:08,724 DEBUG root] Linting config
+[2026-12-07 15:12:08,728 DEBUG root] Shutting down by request from code
+[2026-12-07 15:12:08,731 DEBUG root] NormalShutdown: Linting has finished, no errors were found
+  File "C:\Users\oriss\AppData\Local\Programs\Python\Python313\Lib\site-packages\bzt\cli.py", line 273, in perform
+    self.__lint_config()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\oriss\AppData\Local\Programs\Python\Python313\Lib\site-packages\bzt\cli.py", line 229, in __lint_config
+    raise NormalShutdown("Linting has finished, no errors were found")
+[2026-12-07 15:12:08,731 INFO Engine] Post-processing...
+[2026-12-07 15:12:08,734 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\effective.yml
+[2026-12-07 15:12:08,772 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\effective.json
+[2026-12-07 15:12:08,772 INFO root] Artifacts dir: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345
+[2026-12-07 15:12:08,774 INFO root] Done performing with code: 0
+[2026-12-07 15:12:08,775 DEBUG root] Closing log handler: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-08.650345\bzt.log

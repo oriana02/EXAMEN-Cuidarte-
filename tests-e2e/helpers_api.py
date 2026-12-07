@@ -5,7 +5,7 @@ import random
 import requests
 
 
-API_URL = os.getenv("API_URL", "http://localhost:4444")
+API_URL = os.getenv("API_URL", "http://localhost:4445")
 PDF_PRUEBA = os.path.abspath(
     os.path.join(os.path.dirname(__file__), "..", "performance", "files", "examen.pdf")
 )

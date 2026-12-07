@@ -1,16 +1,16 @@
-2026-12-06 23:26:53,824 INFO o.j.r.PluginManagerCMD: Command is: install-for-jmx
-2026-12-06 23:26:54,020 INFO o.j.r.JARSourceHTTP: Found cached repo
-2026-12-06 23:26:54,533 INFO o.j.r.PluginManager: Plugins Status: [jpgc-functions=2.2, jpgc-casutg=3.1.1, jpgc-dummy=0.4, jpgc-ffw=2.0, jpgc-fifo=0.2, jpgc-json=2.7, jpgc-prmctl=0.4, jpgc-perfmon=2.1, jpgc-plugins-manager=1.11, jpgc-tst=2.6, jmeter-core=5.5, jmeter-ftp=5.5, jmeter-http=5.5, jmeter-jdbc=5.5, jmeter-jms=5.5, jmeter-junit=5.5, jmeter-java=5.5, jmeter-ldap=5.5, jmeter-mail=5.5, jmeter-mongodb=5.5, jmeter-native=5.5, jmeter-tcp=5.5, jmeter-components=5.5]
-2026-12-06 23:26:54,538 INFO o.j.r.PluginManagerCMD: Params line is: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\reports\artifacts\modified_requests-19.jmx
-2026-12-06 23:26:55,044 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
-2026-12-06 23:26:55,060 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
-2026-12-06 23:26:55,060 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
-2026-12-06 23:26:55,123 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
-2026-12-06 23:26:55,127 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
-2026-12-06 23:26:55,155 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
-2026-12-06 23:26:55,155 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
-2026-12-06 23:26:55,155 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
-2026-12-06 23:26:55,155 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
-2026-12-06 23:26:55,155 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
-2026-12-06 23:26:55,155 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
-2026-12-06 23:26:55,314 INFO o.j.r.PluginManager: Finishing without changes
+2026-12-07 15:12:59,079 INFO o.j.r.PluginManagerCMD: Command is: install-for-jmx
+2026-12-07 15:12:59,285 INFO o.j.r.JARSourceHTTP: Found cached repo
+2026-12-07 15:12:59,868 INFO o.j.r.PluginManager: Plugins Status: [jpgc-functions=2.2, jpgc-casutg=3.1.1, jpgc-dummy=0.4, jpgc-ffw=2.0, jpgc-fifo=0.2, jpgc-json=2.7, jpgc-prmctl=0.4, jpgc-perfmon=2.1, jpgc-plugins-manager=1.11, jpgc-tst=2.6, jmeter-core=5.5, jmeter-ftp=5.5, jmeter-http=5.5, jmeter-jdbc=5.5, jmeter-jms=5.5, jmeter-junit=5.5, jmeter-java=5.5, jmeter-ldap=5.5, jmeter-mail=5.5, jmeter-mongodb=5.5, jmeter-native=5.5, jmeter-tcp=5.5, jmeter-components=5.5]
+2026-12-07 15:12:59,877 INFO o.j.r.PluginManagerCMD: Params line is: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-3.jmx
+2026-12-07 15:13:00,578 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-07 15:13:00,613 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-07 15:13:00,622 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-07 15:13:00,680 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2026-12-07 15:13:00,689 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-07 15:13:00,894 INFO o.j.r.PluginManager: Finishing without changes

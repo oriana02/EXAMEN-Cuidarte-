@@ -1,0 +1,1401 @@
+[2026-12-07 15:12:24,852 INFO root] Taurus CLI Tool v1.17.4
+[2026-12-07 15:12:24,853 DEBUG root] Build: 14944 Fri Nov 20 07:32:37 UTC 2026
+[2026-12-07 15:12:24,853 DEBUG root] Extended git info:  88390a12 Release 1.17.4
+[2026-12-07 15:12:24,853 DEBUG root] Command-line options: {'log': 'C:\\Users\\oriss\\AppData\\Local\\Temp\\bzt_sjh_njxo.log', 'option': None, 'quiet': None, 'verbose': None, 'no_system_configs': None, 'aliases': []}
+[2026-12-07 15:12:24,854 DEBUG root] Python: CPython 3.13.7
+[2026-12-07 15:12:24,854 DEBUG root] OS: uname_result(system='Windows', node='oriana', release='11', version='10.0.26300', machine='AMD64')
+[2026-12-07 15:12:24,880 DEBUG root] Path to interpreter: C:\Users\oriss\AppData\Local\Programs\Python\Python313\python.exe
+[2026-12-07 15:12:24,880 DEBUG root] Path to packages: ['C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\bzt.exe', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\python313.zip', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\DLLs', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313', 'C:\\Users\\oriss\\AppData\\Roaming\\Python\\Python313\\site-packages', 'C:\\Users\\oriss\\AppData\\Roaming\\Python\\Python313\\site-packages\\win32', 'C:\\Users\\oriss\\AppData\\Roaming\\Python\\Python313\\site-packages\\win32\\lib', 'C:\\Users\\oriss\\AppData\\Roaming\\Python\\Python313\\site-packages\\Pythonwin', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages', 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\setuptools\\_vendor']
+[2026-12-07 15:12:24,893 DEBUG root] Default python: C:\Users\oriss\AppData\Local\Programs\Python\Python313\python.EXE
+[2026-12-07 15:12:24,904 DEBUG root] Default python3: C:\Users\oriss\AppData\Local\Microsoft\WindowsApps\python3.EXE
+[2026-12-07 15:12:24,904 DEBUG root] Using personal config: C:\Users\oriss\.bzt-rc
+[2026-12-07 15:12:24,904 INFO root] Starting with configs: ['C:\\Users\\oriss\\.bzt-rc', 'taurus.yml']
+[2026-12-07 15:12:24,905 INFO Engine] Configuring...
+[2026-12-07 15:12:25,016 DEBUG Engine] Base configs list: ['C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\resources/10-base-config.yml']
+[2026-12-07 15:12:25,016 DEBUG Engine.Configuration] Configs: ['C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\resources/10-base-config.yml']
+[2026-12-07 15:12:25,016 DEBUG Engine.Configuration] Reading C:\Users\oriss\AppData\Local\Programs\Python\Python313\Lib\site-packages\bzt\resources/10-base-config.yml as YAML
+[2026-12-07 15:12:25,036 DEBUG Engine] User configs list: ['C:\\Users\\oriss\\.bzt-rc', 'taurus.yml']
+[2026-12-07 15:12:25,036 DEBUG Engine.Configuration] Configs: ['C:\\Users\\oriss\\.bzt-rc', 'taurus.yml']
+[2026-12-07 15:12:25,037 DEBUG Engine.Configuration] Reading C:\Users\oriss\.bzt-rc as YAML
+[2026-12-07 15:12:25,040 DEBUG Engine.Configuration] Reading taurus.yml as YAML
+[2026-12-07 15:12:25,057 DEBUG Engine.Configuration] Configs: ['C:\\Users\\oriss\\.bzt-rc', 'taurus.yml']
+[2026-12-07 15:12:25,057 DEBUG Engine.Configuration] Reading C:\Users\oriss\.bzt-rc as YAML
+[2026-12-07 15:12:25,060 DEBUG Engine.Configuration] Reading taurus.yml as YAML
+[2026-12-07 15:12:25,077 INFO HTTPClient] Proxy settings not set
+[2026-12-07 15:12:25,078 DEBUG Engine] Requesting updates info: https://gettaurus.org/updates/?version=1.17.4&installID=windows-c13e6032bc6e
+[2026-12-07 15:12:25,078 INFO Engine] Artifacts dir: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638
+[2026-12-07 15:12:25,078 DEBUG HTTPClient] Making HTTP request GET https://gettaurus.org/updates/?version=1.17.4&installID=windows-c13e6032bc6e
+[2026-12-07 15:12:25,081 DEBUG urllib3.connectionpool] Starting new HTTPS connection (1): gettaurus.org:443
+[2026-12-07 15:12:25,081 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\effective
+[2026-12-07 15:12:25,084 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\effective.yml
+[2026-12-07 15:12:25,133 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\effective.json
+[2026-12-07 15:12:25,134 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\merged.yml
+[2026-12-07 15:12:25,157 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\merged.yml
+[2026-12-07 15:12:25,169 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\merged.json
+[2026-12-07 15:12:25,171 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\merged.json
+[2026-12-07 15:12:25,172 DEBUG Engine] Add existing artifact (move=False): C:\Users\oriss\.bzt-rc
+[2026-12-07 15:12:25,173 DEBUG Engine] Copying C:\Users\oriss\.bzt-rc to C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\.bzt-rc
+[2026-12-07 15:12:25,178 DEBUG Engine] Add existing artifact (move=False): taurus.yml
+[2026-12-07 15:12:25,179 DEBUG Engine] Copying taurus.yml to C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\taurus.yml
+[2026-12-07 15:12:25,183 DEBUG Engine] Set PYTHONPATH to :
+	CURRENT: '' +
+	TEMP: 'C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\python-packages\3.13.7' +
+	USER: 'C:\Users\oriss\.bzt\python-packages\3.13.7'
+[2026-12-07 15:12:25,183 DEBUG Engine] Content of user packages dir: []
+[2026-12-07 15:12:25,184 DEBUG Engine] OS env: OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
+[2026-12-07 15:12:25,184 DEBUG Engine] OS env: TAURUS_ARTIFACTS_DIR=C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638
+[2026-12-07 15:12:25,184 DEBUG root] Closing log handler: C:\Users\oriss\AppData\Local\Temp\bzt_sjh_njxo.log
+[2026-12-07 15:12:25,187 DEBUG root] Switched writing logs to C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\bzt.log
+[2026-12-07 15:12:25,187 DEBUG root] Linting config
+[2026-12-07 15:12:25,190 INFO Engine] Preparing...
+[2026-12-07 15:12:25,192 DEBUG Engine] Module config: consolidator {'class': 'bzt.modules.aggregator.ConsolidatingAggregator'}
+[2026-12-07 15:12:25,192 DEBUG root] Importing module: bzt.modules.aggregator
+[2026-12-07 15:12:25,893 DEBUG root] Loading class: 'ConsolidatingAggregator' from <module 'bzt.modules.aggregator' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\aggregator.py'>
+[2026-12-07 15:12:25,894 DEBUG Engine.consolidator] Buffer scaling setup: percentile 95.0 from [0.0, 50.0, 90.0, 95.0, 99.0, 99.9, 100.0] selected
+[2026-12-07 15:12:25,894 DEBUG Engine] Module config: monitoring {'class': 'bzt.modules.monitoring.Monitoring'}
+[2026-12-07 15:12:25,894 DEBUG root] Importing module: bzt.modules.monitoring
+[2026-12-07 15:12:25,907 DEBUG root] Loading class: 'Monitoring' from <module 'bzt.modules.monitoring' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\monitoring.py'>
+[2026-12-07 15:12:25,907 INFO Engine.monitoring.LocalClient] Using StandardLocalMonitor for engine health monitoring
+[2026-12-07 15:12:25,908 DEBUG Engine] Module config: local {'class': 'bzt.modules.provisioning.Local'}
+[2026-12-07 15:12:25,908 DEBUG root] Importing module: bzt.modules.provisioning
+[2026-12-07 15:12:25,908 DEBUG root] Loading class: 'Local' from <module 'bzt.modules.provisioning' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\provisioning.py'>
+[2026-12-07 15:12:25,908 DEBUG Engine] Module config: jmeter {'class': 'bzt.modules.jmeter.JMeterExecutor', 'protocol-handlers': {'http': 'bzt.jmx.http.HTTPProtocolHandler', 'mqtt': 'bzt.jmx.mqtt.MQTTProtocolHandler', 'grpc': 'bzt.jmx.grpc.GRPCProtocolHandler'}, 'plugins': ['jpgc-casutg', 'jpgc-dummy', 'jpgc-ffw', 'jpgc-fifo', 'jpgc-functions', 'jpgc-json', 'jpgc-perfmon', 'jpgc-prmctl', 'jpgc-tst'], 'properties': {'jmeter.save.saveservice.autoflush': 'true', 'jmeter.save.saveservice.connect_time': 'true', 'jmeterengine.force.system.exit': 'true', 'summariser.name': ''}}
+[2026-12-07 15:12:25,908 DEBUG root] Importing module: bzt.modules.jmeter
+[2026-12-07 15:12:25,970 DEBUG root] Loading class: 'JMeterExecutor' from <module 'bzt.modules.jmeter' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\jmeter.py'>
+[2026-12-07 15:12:25,971 DEBUG Engine.local] Preparing executor: jmeter/2255249474624
+[2026-12-07 15:12:25,972 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter.log
+[2026-12-07 15:12:25,973 DEBUG Engine.jmeter] Checking if port 4445 is free
+[2026-12-07 15:12:25,975 DEBUG Engine.jmeter] Port 4445 is free
+[2026-12-07 15:12:25,975 DEBUG Engine.jmeter] Using port 4445 for management
+[2026-12-07 15:12:25,975 DEBUG Engine.jmeter] Getting Jmeter version.
+[2026-12-07 15:12:25,975 DEBUG Engine.jmeter] Autodetect version is enabled
+[2026-12-07 15:12:25,976 DEBUG Engine.jmeter] JMeter version: 5.5
+[2026-12-07 15:12:25,976 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\requests.jmx
+[2026-12-07 15:12:25,989 DEBUG root] Importing module: bzt.jmx.http
+[2026-12-07 15:12:25,995 DEBUG root] Loading class: 'HTTPProtocolHandler' from <module 'bzt.jmx.http' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\http.py'>
+[2026-12-07 15:12:25,995 DEBUG root] Importing module: bzt.jmx.mqtt
+[2026-12-07 15:12:26,000 DEBUG root] Loading class: 'MQTTProtocolHandler' from <module 'bzt.jmx.mqtt' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\mqtt.py'>
+[2026-12-07 15:12:26,000 DEBUG root] Importing module: bzt.jmx.grpc
+[2026-12-07 15:12:26,006 DEBUG root] Loading class: 'GRPCProtocolHandler' from <module 'bzt.jmx.grpc' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\grpc.py'>
+[2026-12-07 15:12:26,011 DEBUG JMeterScenarioBuilder] Saving JMX to: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\requests.jmx
+[2026-12-07 15:12:26,019 DEBUG Engine.jmeter] Additional system properties {'sun.net.inetaddr.ttl': 0}
+[2026-12-07 15:12:26,020 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\system.properties
+[2026-12-07 15:12:26,023 DEBUG Engine.jmeter] Additional properties: {'jmeter.save.saveservice.autoflush': 'true', 'jmeter.save.saveservice.connect_time': 'true', 'jmeterengine.force.system.exit': 'true', 'summariser.name': '', 'jmeterengine.nongui.port': 4445, 'jmeterengine.nongui.maxport': 4445, 'jmeter.save.saveservice.timestamp_format': 'ms', 'sampleresult.default.encoding': 'UTF-8', 'user.classpath': 'C:/Users/oriss/Desktop/Seg y Calidad en el Software/Cuidarte-v2/CodigoFuenteETB/performance/2026-12-07_15-12-25.078638;C:/Users/oriss/Desktop/Seg y Calidad en el Software/Cuidarte-v2/CodigoFuenteETB/performance/2026-12-07_15-12-25.078638'}
+[2026-12-07 15:12:26,023 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-bzt.properties
+[2026-12-07 15:12:26,026 DEBUG Engine.jmeter.JavaVM] Trying JavaVM: ['java', '-version']
+[2026-12-07 15:12:26,027 DEBUG root] Executing shell: ['java', '-version'] at .
+[2026-12-07 15:12:26,278 DEBUG Engine.jmeter.JavaVM] JavaVM output: java version "21.0.8" 2025-07-15 LTS
+Java(TM) SE Runtime Environment (build 21.0.8+12-LTS-250)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.8+12-LTS-250, mixed mode, sharing)
+
+[2026-12-07 15:12:26,278 DEBUG Engine.jmeter.TclLibrary] Checking if TCL_LIBRARY variable is present in environment
+[2026-12-07 15:12:26,278 DEBUG Engine.jmeter.TclLibrary] TCL_LIBRARY environment variable is not present
+[2026-12-07 15:12:26,286 DEBUG Engine.jmeter.TclLibrary] Tcl directory was found: C:\Users\oriss\AppData\Local\Programs\Python\Python313\tcl\tcl8.6
+[2026-12-07 15:12:26,287 DEBUG Engine.jmeter.TclLibrary] Setting environment TCL_LIBRARY=C:\Users\oriss\AppData\Local\Programs\Python\Python313\tcl\tcl8.6
+[2026-12-07 15:12:26,287 DEBUG Engine.jmeter.TclLibrary] Checking if TCL_LIBRARY variable is present in environment
+[2026-12-07 15:12:26,287 DEBUG Engine.jmeter.TclLibrary] TCL_LIBRARY environment variable is present
+[2026-12-07 15:12:26,288 DEBUG Engine.jmeter.JMeter] Trying JMeter..
+[2026-12-07 15:12:26,290 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-j', 'C:\\Users\\oriss\\AppData\\Local\\Temp\\jmeter_xl2jvqdlog', '--version'] at .
+[2026-12-07 15:12:26,670 DEBUG urllib3.connectionpool] https://gettaurus.org:443 "GET /updates/?version=1.17.4&installID=windows-c13e6032bc6e HTTP/1.1" 500 778
+[2026-12-07 15:12:26,671 DEBUG Engine] Failed to check for updates, server returned 5xx NoneType: None
+
+[2026-12-07 15:12:26,671 WARNING Engine] Failed to check for updates, server returned 5xx.
+[2026-12-07 15:12:30,059 DEBUG Engine.jmeter.JMeter] JMeter check:     _    ____   _    ____ _   _ _____       _ __  __ _____ _____ _____ ____
+   / \  |  _ \ / \  / ___| | | | ____|     | |  \/  | ____|_   _| ____|  _ \
+  / _ \ | |_) / _ \| |   | |_| |  _|    _  | | |\/| |  _|   | | |  _| | |_) |
+ / ___ \|  __/ ___ \ |___|  _  | |___  | |_| | |  | | |___  | | | |___|  _ <
+/_/   \_\_| /_/   \_\____|_| |_|_____|  \___/|_|  |_|_____| |_| |_____|_| \_\ 5.5
+
+Copyright (c) 1999-2022 The Apache Software Foundation
+
+ / 
+[2026-12-07 15:12:30,071 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi.jtl
+[2026-12-07 15:12:30,073 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\error.jtl
+[2026-12-07 15:12:30,074 DEBUG Engine.jmeter.LoadSettingsProcessor] Load: LoadSpec(concurrency=50, throughput=None, ramp_up=10.0, hold=30.0, iterations=0, duration=40.0, steps=None)
+[2026-12-07 15:12:30,080 DEBUG Engine.jmeter.LoadSettingsProcessor.ThreadGroupHandler] Converting ThreadGroup (crud_simple) to ConcurrencyThreadGroup and apply load parameters
+[2026-12-07 15:12:30,081 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests.jmx
+[2026-12-07 15:12:30,081 DEBUG JMX] Saving JMX to: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests.jmx
+[2026-12-07 15:12:30,084 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\PluginsManagerCMD.bat', 'install-for-jmx', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\modified_requests.jmx'] at .
+[2026-12-07 15:12:37,566 DEBUG Engine.jmeter.JMeter] Try to detect plugins for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests.jmx
+2026-12-07 15:12:31,671 INFO o.j.r.PluginManagerCMD: Command is: install-for-jmx
+2026-12-07 15:12:31,855 INFO o.j.r.JARSourceHTTP: Requesting https://jmeter-plugins.org/repo/?installID=windows_11-75f1da2b097f5884da533d45e80fa1a0-nongui
+2026-12-07 15:12:35,301 INFO o.j.r.PluginManager: Plugins Status: [jpgc-functions=2.2, jpgc-casutg=3.1.1, jpgc-dummy=0.4, jpgc-ffw=2.0, jpgc-fifo=0.2, jpgc-json=2.7, jpgc-prmctl=0.4, jpgc-perfmon=2.1, jpgc-plugins-manager=1.11, jpgc-tst=2.6, jmeter-core=5.5, jmeter-ftp=5.5, jmeter-http=5.5, jmeter-jdbc=5.5, jmeter-jms=5.5, jmeter-junit=5.5, jmeter-java=5.5, jmeter-ldap=5.5, jmeter-mail=5.5, jmeter-mongodb=5.5, jmeter-native=5.5, jmeter-tcp=5.5, jmeter-components=5.5]
+2026-12-07 15:12:35,303 INFO o.j.r.PluginManagerCMD: Params line is: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests.jmx
+2026-12-07 15:12:35,973 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-07 15:12:36,013 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-07 15:12:36,029 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-07 15:12:36,156 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2026-12-07 15:12:36,162 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2026-12-07 15:12:36,211 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:36,211 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:36,211 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:36,211 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:36,211 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-07 15:12:36,211 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-07 15:12:36,454 INFO o.j.r.PluginManager: Finishing without changes
+
+
+[2026-12-07 15:12:37,567 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter.out
+[2026-12-07 15:12:37,568 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter.err
+[2026-12-07 15:12:37,571 DEBUG Engine.local] Preparing executor: jmeter/2255249624592
+[2026-12-07 15:12:37,572 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-1.log
+[2026-12-07 15:12:37,572 DEBUG Engine.jmeter] Checking if port 4446 is free
+[2026-12-07 15:12:37,573 DEBUG Engine.jmeter] Port 4446 is free
+[2026-12-07 15:12:37,573 DEBUG Engine.jmeter] Using port 4446 for management
+[2026-12-07 15:12:37,573 DEBUG Engine.jmeter] Getting Jmeter version.
+[2026-12-07 15:12:37,573 DEBUG Engine.jmeter] Autodetect version is enabled
+[2026-12-07 15:12:37,573 DEBUG Engine.jmeter] JMeter version: 5.5
+[2026-12-07 15:12:37,574 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\requests-1.jmx
+[2026-12-07 15:12:37,574 DEBUG root] Importing module: bzt.jmx.http
+[2026-12-07 15:12:37,575 DEBUG root] Loading class: 'HTTPProtocolHandler' from <module 'bzt.jmx.http' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\http.py'>
+[2026-12-07 15:12:37,575 DEBUG root] Importing module: bzt.jmx.mqtt
+[2026-12-07 15:12:37,575 DEBUG root] Loading class: 'MQTTProtocolHandler' from <module 'bzt.jmx.mqtt' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\mqtt.py'>
+[2026-12-07 15:12:37,575 DEBUG root] Importing module: bzt.jmx.grpc
+[2026-12-07 15:12:37,575 DEBUG root] Loading class: 'GRPCProtocolHandler' from <module 'bzt.jmx.grpc' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\grpc.py'>
+[2026-12-07 15:12:37,652 DEBUG JMeterScenarioBuilder] Saving JMX to: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\requests-1.jmx
+[2026-12-07 15:12:37,655 DEBUG Engine.jmeter] Additional system properties {'sun.net.inetaddr.ttl': 0}
+[2026-12-07 15:12:37,655 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\system-1.properties
+[2026-12-07 15:12:37,656 DEBUG Engine.jmeter] Additional properties: {'jmeter.save.saveservice.autoflush': 'true', 'jmeter.save.saveservice.connect_time': 'true', 'jmeterengine.force.system.exit': 'true', 'summariser.name': '', 'jmeterengine.nongui.port': 4446, 'jmeterengine.nongui.maxport': 4446, 'jmeter.save.saveservice.timestamp_format': 'ms', 'sampleresult.default.encoding': 'UTF-8', 'user.classpath': 'C:/Users/oriss/Desktop/Seg y Calidad en el Software/Cuidarte-v2/CodigoFuenteETB/performance/2026-12-07_15-12-25.078638;C:/Users/oriss/Desktop/Seg y Calidad en el Software/Cuidarte-v2/CodigoFuenteETB/performance/2026-12-07_15-12-25.078638'}
+[2026-12-07 15:12:37,657 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-bzt-1.properties
+[2026-12-07 15:12:37,658 DEBUG Engine.jmeter.JavaVM] Trying JavaVM: ['java', '-version']
+[2026-12-07 15:12:37,659 DEBUG root] Executing shell: ['java', '-version'] at .
+[2026-12-07 15:12:37,792 DEBUG Engine.jmeter.JavaVM] JavaVM output: java version "21.0.8" 2025-07-15 LTS
+Java(TM) SE Runtime Environment (build 21.0.8+12-LTS-250)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.8+12-LTS-250, mixed mode, sharing)
+
+[2026-12-07 15:12:37,793 DEBUG Engine.jmeter.TclLibrary] Checking if TCL_LIBRARY variable is present in environment
+[2026-12-07 15:12:37,793 DEBUG Engine.jmeter.TclLibrary] TCL_LIBRARY environment variable is present
+[2026-12-07 15:12:37,794 DEBUG Engine.jmeter.JMeter] Trying JMeter..
+[2026-12-07 15:12:37,796 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-j', 'C:\\Users\\oriss\\AppData\\Local\\Temp\\jmeterc32f2jcvlog', '--version'] at .
+[2026-12-07 15:12:40,297 DEBUG Engine.jmeter.JMeter] JMeter check:     _    ____   _    ____ _   _ _____       _ __  __ _____ _____ _____ ____
+   / \  |  _ \ / \  / ___| | | | ____|     | |  \/  | ____|_   _| ____|  _ \
+  / _ \ | |_) / _ \| |   | |_| |  _|    _  | | |\/| |  _|   | | |  _| | |_) |
+ / ___ \|  __/ ___ \ |___|  _  | |___  | |_| | |  | | |___  | | | |___|  _ <
+/_/   \_\_| /_/   \_\____|_| |_|_____|  \___/|_|  |_|_____| |_| |_____|_| \_\ 5.5
+
+Copyright (c) 1999-2022 The Apache Software Foundation
+
+ / 
+[2026-12-07 15:12:40,302 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-1.jtl
+[2026-12-07 15:12:40,303 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\error-1.jtl
+[2026-12-07 15:12:40,305 DEBUG Engine.jmeter.LoadSettingsProcessor] Load: LoadSpec(concurrency=20, throughput=None, ramp_up=10.0, hold=30.0, iterations=0, duration=40.0, steps=None)
+[2026-12-07 15:12:40,307 DEBUG Engine.jmeter.LoadSettingsProcessor.ThreadGroupHandler] Converting ThreadGroup (documentos) to ConcurrencyThreadGroup and apply load parameters
+[2026-12-07 15:12:40,308 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-1.jmx
+[2026-12-07 15:12:40,308 DEBUG JMX] Saving JMX to: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-1.jmx
+[2026-12-07 15:12:40,312 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\PluginsManagerCMD.bat', 'install-for-jmx', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\modified_requests-1.jmx'] at .
+[2026-12-07 15:12:44,486 DEBUG Engine.jmeter.JMeter] Try to detect plugins for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-1.jmx
+2026-12-07 15:12:41,964 INFO o.j.r.PluginManagerCMD: Command is: install-for-jmx
+2026-12-07 15:12:42,096 INFO o.j.r.JARSourceHTTP: Found cached repo
+2026-12-07 15:12:42,501 INFO o.j.r.PluginManager: Plugins Status: [jpgc-functions=2.2, jpgc-casutg=3.1.1, jpgc-dummy=0.4, jpgc-ffw=2.0, jpgc-fifo=0.2, jpgc-json=2.7, jpgc-prmctl=0.4, jpgc-perfmon=2.1, jpgc-plugins-manager=1.11, jpgc-tst=2.6, jmeter-core=5.5, jmeter-ftp=5.5, jmeter-http=5.5, jmeter-jdbc=5.5, jmeter-jms=5.5, jmeter-junit=5.5, jmeter-java=5.5, jmeter-ldap=5.5, jmeter-mail=5.5, jmeter-mongodb=5.5, jmeter-native=5.5, jmeter-tcp=5.5, jmeter-components=5.5]
+2026-12-07 15:12:42,501 INFO o.j.r.PluginManagerCMD: Params line is: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-1.jmx
+2026-12-07 15:12:43,055 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-07 15:12:43,082 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-07 15:12:43,089 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-07 15:12:43,153 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2026-12-07 15:12:43,153 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2026-12-07 15:12:43,192 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:43,192 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:43,192 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:43,192 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:43,192 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-07 15:12:43,192 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-07 15:12:43,393 INFO o.j.r.PluginManager: Finishing without changes
+
+
+[2026-12-07 15:12:44,486 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-1.out
+[2026-12-07 15:12:44,488 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-1.err
+[2026-12-07 15:12:44,493 DEBUG Engine.local] Preparing executor: jmeter/2255249626832
+[2026-12-07 15:12:44,494 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-2.log
+[2026-12-07 15:12:44,495 DEBUG Engine.jmeter] Checking if port 4447 is free
+[2026-12-07 15:12:44,496 DEBUG Engine.jmeter] Port 4447 is free
+[2026-12-07 15:12:44,496 DEBUG Engine.jmeter] Using port 4447 for management
+[2026-12-07 15:12:44,496 DEBUG Engine.jmeter] Getting Jmeter version.
+[2026-12-07 15:12:44,497 DEBUG Engine.jmeter] Autodetect version is enabled
+[2026-12-07 15:12:44,497 DEBUG Engine.jmeter] JMeter version: 5.5
+[2026-12-07 15:12:44,497 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\requests-2.jmx
+[2026-12-07 15:12:44,498 DEBUG root] Importing module: bzt.jmx.http
+[2026-12-07 15:12:44,498 DEBUG root] Loading class: 'HTTPProtocolHandler' from <module 'bzt.jmx.http' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\http.py'>
+[2026-12-07 15:12:44,498 DEBUG root] Importing module: bzt.jmx.mqtt
+[2026-12-07 15:12:44,498 DEBUG root] Loading class: 'MQTTProtocolHandler' from <module 'bzt.jmx.mqtt' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\mqtt.py'>
+[2026-12-07 15:12:44,498 DEBUG root] Importing module: bzt.jmx.grpc
+[2026-12-07 15:12:44,498 DEBUG root] Loading class: 'GRPCProtocolHandler' from <module 'bzt.jmx.grpc' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\grpc.py'>
+[2026-12-07 15:12:44,501 DEBUG JMeterScenarioBuilder] Saving JMX to: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\requests-2.jmx
+[2026-12-07 15:12:44,503 DEBUG Engine.jmeter] Additional system properties {'sun.net.inetaddr.ttl': 0}
+[2026-12-07 15:12:44,504 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\system-2.properties
+[2026-12-07 15:12:44,506 DEBUG Engine.jmeter] Additional properties: {'jmeter.save.saveservice.autoflush': 'true', 'jmeter.save.saveservice.connect_time': 'true', 'jmeterengine.force.system.exit': 'true', 'summariser.name': '', 'jmeterengine.nongui.port': 4447, 'jmeterengine.nongui.maxport': 4447, 'jmeter.save.saveservice.timestamp_format': 'ms', 'sampleresult.default.encoding': 'UTF-8', 'user.classpath': 'C:/Users/oriss/Desktop/Seg y Calidad en el Software/Cuidarte-v2/CodigoFuenteETB/performance/2026-12-07_15-12-25.078638;C:/Users/oriss/Desktop/Seg y Calidad en el Software/Cuidarte-v2/CodigoFuenteETB/performance/2026-12-07_15-12-25.078638'}
+[2026-12-07 15:12:44,508 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-bzt-2.properties
+[2026-12-07 15:12:44,524 DEBUG Engine.jmeter.JavaVM] Trying JavaVM: ['java', '-version']
+[2026-12-07 15:12:44,525 DEBUG root] Executing shell: ['java', '-version'] at .
+[2026-12-07 15:12:44,700 DEBUG Engine.jmeter.JavaVM] JavaVM output: java version "21.0.8" 2025-07-15 LTS
+Java(TM) SE Runtime Environment (build 21.0.8+12-LTS-250)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.8+12-LTS-250, mixed mode, sharing)
+
+[2026-12-07 15:12:44,701 DEBUG Engine.jmeter.TclLibrary] Checking if TCL_LIBRARY variable is present in environment
+[2026-12-07 15:12:44,701 DEBUG Engine.jmeter.TclLibrary] TCL_LIBRARY environment variable is present
+[2026-12-07 15:12:44,701 DEBUG Engine.jmeter.JMeter] Trying JMeter..
+[2026-12-07 15:12:44,703 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-j', 'C:\\Users\\oriss\\AppData\\Local\\Temp\\jmeterrfrbr7tclog', '--version'] at .
+[2026-12-07 15:12:48,138 DEBUG Engine.jmeter.JMeter] JMeter check:     _    ____   _    ____ _   _ _____       _ __  __ _____ _____ _____ ____
+   / \  |  _ \ / \  / ___| | | | ____|     | |  \/  | ____|_   _| ____|  _ \
+  / _ \ | |_) / _ \| |   | |_| |  _|    _  | | |\/| |  _|   | | |  _| | |_) |
+ / ___ \|  __/ ___ \ |___|  _  | |___  | |_| | |  | | |___  | | | |___|  _ <
+/_/   \_\_| /_/   \_\____|_| |_|_____|  \___/|_|  |_|_____| |_| |_____|_| \_\ 5.5
+
+Copyright (c) 1999-2022 The Apache Software Foundation
+
+ / 
+[2026-12-07 15:12:48,142 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-2.jtl
+[2026-12-07 15:12:48,143 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\error-2.jtl
+[2026-12-07 15:12:48,144 DEBUG Engine.jmeter.LoadSettingsProcessor] Load: LoadSpec(concurrency=200, throughput=None, ramp_up=60.0, hold=60.0, iterations=0, duration=120.0, steps=None)
+[2026-12-07 15:12:48,145 DEBUG Engine.jmeter.LoadSettingsProcessor.ThreadGroupHandler] Converting ThreadGroup (estres_200) to ConcurrencyThreadGroup and apply load parameters
+[2026-12-07 15:12:48,146 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-2.jmx
+[2026-12-07 15:12:48,146 DEBUG JMX] Saving JMX to: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-2.jmx
+[2026-12-07 15:12:48,152 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\PluginsManagerCMD.bat', 'install-for-jmx', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\modified_requests-2.jmx'] at .
+[2026-12-07 15:12:54,434 DEBUG Engine.jmeter.JMeter] Try to detect plugins for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-2.jmx
+2026-12-07 15:12:51,029 INFO o.j.r.PluginManagerCMD: Command is: install-for-jmx
+2026-12-07 15:12:51,287 INFO o.j.r.JARSourceHTTP: Found cached repo
+2026-12-07 15:12:52,041 INFO o.j.r.PluginManager: Plugins Status: [jpgc-functions=2.2, jpgc-casutg=3.1.1, jpgc-dummy=0.4, jpgc-ffw=2.0, jpgc-fifo=0.2, jpgc-json=2.7, jpgc-prmctl=0.4, jpgc-perfmon=2.1, jpgc-plugins-manager=1.11, jpgc-tst=2.6, jmeter-core=5.5, jmeter-ftp=5.5, jmeter-http=5.5, jmeter-jdbc=5.5, jmeter-jms=5.5, jmeter-junit=5.5, jmeter-java=5.5, jmeter-ldap=5.5, jmeter-mail=5.5, jmeter-mongodb=5.5, jmeter-native=5.5, jmeter-tcp=5.5, jmeter-components=5.5]
+2026-12-07 15:12:52,057 INFO o.j.r.PluginManagerCMD: Params line is: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-2.jmx
+2026-12-07 15:12:52,950 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-07 15:12:52,995 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-07 15:12:53,008 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-07 15:12:53,096 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2026-12-07 15:12:53,100 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2026-12-07 15:12:53,142 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:53,142 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:53,142 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:53,142 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:12:53,142 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-07 15:12:53,142 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-07 15:12:53,397 INFO o.j.r.PluginManager: Finishing without changes
+
+
+[2026-12-07 15:12:54,435 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-2.out
+[2026-12-07 15:12:54,438 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-2.err
+[2026-12-07 15:12:54,440 DEBUG Engine.local] Preparing executor: jmeter/2255249627152
+[2026-12-07 15:12:54,441 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-3.log
+[2026-12-07 15:12:54,441 DEBUG Engine.jmeter] Checking if port 4448 is free
+[2026-12-07 15:12:54,442 DEBUG Engine.jmeter] Port 4448 is free
+[2026-12-07 15:12:54,442 DEBUG Engine.jmeter] Using port 4448 for management
+[2026-12-07 15:12:54,442 DEBUG Engine.jmeter] Getting Jmeter version.
+[2026-12-07 15:12:54,442 DEBUG Engine.jmeter] Autodetect version is enabled
+[2026-12-07 15:12:54,442 DEBUG Engine.jmeter] JMeter version: 5.5
+[2026-12-07 15:12:54,443 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\requests-3.jmx
+[2026-12-07 15:12:54,444 DEBUG root] Importing module: bzt.jmx.http
+[2026-12-07 15:12:54,444 DEBUG root] Loading class: 'HTTPProtocolHandler' from <module 'bzt.jmx.http' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\http.py'>
+[2026-12-07 15:12:54,444 DEBUG root] Importing module: bzt.jmx.mqtt
+[2026-12-07 15:12:54,444 DEBUG root] Loading class: 'MQTTProtocolHandler' from <module 'bzt.jmx.mqtt' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\mqtt.py'>
+[2026-12-07 15:12:54,444 DEBUG root] Importing module: bzt.jmx.grpc
+[2026-12-07 15:12:54,444 DEBUG root] Loading class: 'GRPCProtocolHandler' from <module 'bzt.jmx.grpc' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\jmx\\grpc.py'>
+[2026-12-07 15:12:54,448 DEBUG JMeterScenarioBuilder] Saving JMX to: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\requests-3.jmx
+[2026-12-07 15:12:54,450 DEBUG Engine.jmeter] Additional system properties {'sun.net.inetaddr.ttl': 0}
+[2026-12-07 15:12:54,451 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\system-3.properties
+[2026-12-07 15:12:54,453 DEBUG Engine.jmeter] Additional properties: {'jmeter.save.saveservice.autoflush': 'true', 'jmeter.save.saveservice.connect_time': 'true', 'jmeterengine.force.system.exit': 'true', 'summariser.name': '', 'jmeterengine.nongui.port': 4448, 'jmeterengine.nongui.maxport': 4448, 'jmeter.save.saveservice.timestamp_format': 'ms', 'sampleresult.default.encoding': 'UTF-8', 'user.classpath': 'C:/Users/oriss/Desktop/Seg y Calidad en el Software/Cuidarte-v2/CodigoFuenteETB/performance/2026-12-07_15-12-25.078638;C:/Users/oriss/Desktop/Seg y Calidad en el Software/Cuidarte-v2/CodigoFuenteETB/performance/2026-12-07_15-12-25.078638'}
+[2026-12-07 15:12:54,453 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-bzt-3.properties
+[2026-12-07 15:12:54,455 DEBUG Engine.jmeter.JavaVM] Trying JavaVM: ['java', '-version']
+[2026-12-07 15:12:54,456 DEBUG root] Executing shell: ['java', '-version'] at .
+[2026-12-07 15:12:54,778 DEBUG Engine.jmeter.JavaVM] JavaVM output: java version "21.0.8" 2025-07-15 LTS
+Java(TM) SE Runtime Environment (build 21.0.8+12-LTS-250)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.8+12-LTS-250, mixed mode, sharing)
+
+[2026-12-07 15:12:54,779 DEBUG Engine.jmeter.TclLibrary] Checking if TCL_LIBRARY variable is present in environment
+[2026-12-07 15:12:54,779 DEBUG Engine.jmeter.TclLibrary] TCL_LIBRARY environment variable is present
+[2026-12-07 15:12:54,780 DEBUG Engine.jmeter.JMeter] Trying JMeter..
+[2026-12-07 15:12:54,782 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-j', 'C:\\Users\\oriss\\AppData\\Local\\Temp\\jmeter5etlstqzlog', '--version'] at .
+[2026-12-07 15:12:57,288 DEBUG Engine.jmeter.JMeter] JMeter check:     _    ____   _    ____ _   _ _____       _ __  __ _____ _____ _____ ____
+   / \  |  _ \ / \  / ___| | | | ____|     | |  \/  | ____|_   _| ____|  _ \
+  / _ \ | |_) / _ \| |   | |_| |  _|    _  | | |\/| |  _|   | | |  _| | |_) |
+ / ___ \|  __/ ___ \ |___|  _  | |___  | |_| | |  | | |___  | | | |___|  _ <
+/_/   \_\_| /_/   \_\____|_| |_|_____|  \___/|_|  |_|_____| |_| |_____|_| \_\ 5.5
+
+Copyright (c) 1999-2022 The Apache Software Foundation
+
+ / 
+[2026-12-07 15:12:57,292 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-3.jtl
+[2026-12-07 15:12:57,293 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\error-3.jtl
+[2026-12-07 15:12:57,294 DEBUG Engine.jmeter.LoadSettingsProcessor] Load: LoadSpec(concurrency=5, throughput=None, ramp_up=10.0, hold=30.0, iterations=0, duration=40.0, steps=None)
+[2026-12-07 15:12:57,296 DEBUG Engine.jmeter.LoadSettingsProcessor.ThreadGroupHandler] Converting ThreadGroup (documentos_9mb) to ConcurrencyThreadGroup and apply load parameters
+[2026-12-07 15:12:57,297 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-3.jmx
+[2026-12-07 15:12:57,297 DEBUG JMX] Saving JMX to: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-3.jmx
+[2026-12-07 15:12:57,300 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\PluginsManagerCMD.bat', 'install-for-jmx', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\modified_requests-3.jmx'] at .
+[2026-12-07 15:13:01,983 DEBUG Engine.jmeter.JMeter] Try to detect plugins for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-3.jmx
+2026-12-07 15:12:59,079 INFO o.j.r.PluginManagerCMD: Command is: install-for-jmx
+2026-12-07 15:12:59,285 INFO o.j.r.JARSourceHTTP: Found cached repo
+2026-12-07 15:12:59,868 INFO o.j.r.PluginManager: Plugins Status: [jpgc-functions=2.2, jpgc-casutg=3.1.1, jpgc-dummy=0.4, jpgc-ffw=2.0, jpgc-fifo=0.2, jpgc-json=2.7, jpgc-prmctl=0.4, jpgc-perfmon=2.1, jpgc-plugins-manager=1.11, jpgc-tst=2.6, jmeter-core=5.5, jmeter-ftp=5.5, jmeter-http=5.5, jmeter-jdbc=5.5, jmeter-jms=5.5, jmeter-junit=5.5, jmeter-java=5.5, jmeter-ldap=5.5, jmeter-mail=5.5, jmeter-mongodb=5.5, jmeter-native=5.5, jmeter-tcp=5.5, jmeter-components=5.5]
+2026-12-07 15:12:59,877 INFO o.j.r.PluginManagerCMD: Params line is: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-3.jmx
+2026-12-07 15:13:00,578 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-07 15:13:00,613 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-07 15:13:00,622 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-07 15:13:00,680 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2026-12-07 15:13:00,689 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-07 15:13:00,725 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-07 15:13:00,894 INFO o.j.r.PluginManager: Finishing without changes
+
+
+[2026-12-07 15:13:01,983 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-3.out
+[2026-12-07 15:13:01,985 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\jmeter-3.err
+[2026-12-07 15:13:01,987 DEBUG Engine] Module config: final-stats {'class': 'bzt.modules.reporting.FinalStatus'}
+[2026-12-07 15:13:01,987 DEBUG root] Importing module: bzt.modules.reporting
+[2026-12-07 15:13:02,051 DEBUG root] Loading class: 'FinalStatus' from <module 'bzt.modules.reporting' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\reporting.py'>
+[2026-12-07 15:13:02,052 DEBUG Engine] Module config: console {'class': 'bzt.modules.console.ConsoleStatusReporter'}
+[2026-12-07 15:13:02,052 DEBUG root] Importing module: bzt.modules.console
+[2026-12-07 15:13:02,052 DEBUG root] Loading class: 'ConsoleStatusReporter' from <module 'bzt.modules.console' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\console.py'>
+[2026-12-07 15:13:02,052 DEBUG Engine] Module config: passfail {'class': 'bzt.modules.passfail.PassFailStatus'}
+[2026-12-07 15:13:02,052 DEBUG root] Importing module: bzt.modules.passfail
+[2026-12-07 15:13:02,052 DEBUG root] Loading class: 'PassFailStatus' from <module 'bzt.modules.passfail' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-12-07 15:13:02,052 DEBUG Engine.console] Can't use 'console' screen, trying 'gui'
+[2026-12-07 15:13:02,075 DEBUG root] Importing module: bzt.modules.passfail
+[2026-12-07 15:13:02,075 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-12-07 15:13:02,075 DEBUG root] Importing module: bzt.modules.passfail
+[2026-12-07 15:13:02,076 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-12-07 15:13:02,076 DEBUG root] Importing module: bzt.modules.passfail
+[2026-12-07 15:13:02,076 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-12-07 15:13:02,076 DEBUG root] Importing module: bzt.modules.passfail
+[2026-12-07 15:13:02,076 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-12-07 15:13:02,076 DEBUG root] Importing module: bzt.modules.passfail
+[2026-12-07 15:13:02,076 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-12-07 15:13:02,077 DEBUG root] Importing module: bzt.modules.passfail
+[2026-12-07 15:13:02,077 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-12-07 15:13:02,077 DEBUG root] Importing module: bzt.modules.passfail
+[2026-12-07 15:13:02,077 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\oriss\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-12-07 15:13:02,080 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\effective.yml
+[2026-12-07 15:13:02,115 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\effective.json
+[2026-12-07 15:13:02,116 INFO Engine] Starting...
+[2026-12-07 15:13:02,116 DEBUG Engine] Startup <bzt.modules.monitoring.Monitoring object at 0x0000020D174EF770>
+[2026-12-07 15:13:02,117 DEBUG Engine] Startup <bzt.modules.aggregator.ConsolidatingAggregator object at 0x0000020D08FB3770>
+[2026-12-07 15:13:02,117 DEBUG Engine] Startup <bzt.modules.reporting.FinalStatus object at 0x0000020D17582900>
+[2026-12-07 15:13:02,117 DEBUG Engine] Startup <bzt.modules.console.ConsoleStatusReporter object at 0x0000020D17583A10>
+[2026-12-07 15:13:02,117 INFO Engine.console] Waiting for results...
+[2026-12-07 15:13:02,118 DEBUG Engine] Startup <bzt.modules.reporting.FinalStatus object at 0x0000020D17880410>
+[2026-12-07 15:13:02,118 DEBUG Engine] Startup <bzt.modules.passfail.PassFailStatus object at 0x0000020D178AC2F0>
+[2026-12-07 15:13:02,118 DEBUG Engine] Startup <bzt.modules.provisioning.Local object at 0x0000020D174EFE00>
+[2026-12-07 15:13:02,118 DEBUG Engine.local] Delay setup for jmeter/crud_simple: 0(start-at) + 0(delay) = 0
+[2026-12-07 15:13:02,118 DEBUG Engine.local] Delay setup for jmeter/documentos: 0(start-at) + 50.0(delay) = 50.0
+[2026-12-07 15:13:02,118 DEBUG Engine.local] Delay setup for jmeter/estres_200: 0(start-at) + 100.0(delay) = 100.0
+[2026-12-07 15:13:02,118 DEBUG Engine.local] Delay setup for jmeter/documentos_9mb: 0(start-at) + 230.0(delay) = 230.0
+[2026-12-07 15:13:02,122 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\effective.yml
+[2026-12-07 15:13:02,186 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\effective.json
+[2026-12-07 15:13:02,187 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:02,187 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:02,187 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\GRACEFUL
+[2026-12-07 15:13:02,188 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-t', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\modified_requests.jmx', '-j', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\jmeter.log', '-q', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\jmeter-bzt.properties', '-n', '-S', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\system.properties'] at C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance
+[2026-12-07 15:13:02,223 DEBUG Engine.local] Starting execution: jmeter/crud_simple, rest of available slots: 9223372036854775806
+[2026-12-07 15:13:02,223 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:02,224 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:02,224 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:02,224 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:02,224 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:02,225 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:02,225 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:02,649 INFO Engine.console] Did not mute console logging
+[2026-12-07 15:13:03,685 INFO Engine.console] Waiting for finish...
+[2026-12-07 15:13:04,015 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:04,016 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:04,016 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:04,017 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:04,017 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:04,017 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:05,016 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:05,016 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:05,017 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:05,017 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:05,017 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:05,017 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:06,016 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:06,016 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:06,017 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:06,017 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:06,018 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:06,019 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:07,016 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:07,017 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:07,018 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:07,019 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:07,019 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:07,019 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:08,017 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:08,017 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:08,018 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:08,018 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:08,018 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:08,018 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:09,017 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:09,018 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:09,018 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:09,019 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:09,019 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:09,020 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:10,027 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:10,029 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:10,030 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:10,034 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:10,034 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:10,035 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:11,030 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:11,031 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:11,031 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:11,032 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:11,032 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:11,038 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:12,042 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:12,048 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:12,049 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:12,049 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:12,049 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:12,049 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:13,039 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:13,039 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:13,039 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:13,039 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:13,040 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:13,040 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:14,039 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:14,040 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:14,040 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:14,040 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:14,040 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:14,040 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:15,040 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:15,041 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:15,042 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:15,043 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:15,043 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:15,043 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:16,041 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:16,041 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:16,041 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:16,041 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:16,041 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:16,041 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:17,042 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:17,042 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:17,043 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:17,043 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:17,043 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:17,043 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:18,042 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:18,042 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:18,042 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:18,043 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:18,044 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:18,044 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:19,043 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:19,043 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:19,043 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:19,043 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:19,043 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:19,044 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:20,043 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:20,044 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:20,044 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:20,044 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:20,044 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:20,045 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:20,093 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 3s
+[2026-12-07 15:13:21,044 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:21,044 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:21,044 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:21,045 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:21,045 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:21,045 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:22,044 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:22,044 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:22,044 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:22,044 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:22,044 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:22,045 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:23,045 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:23,045 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:23,045 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:23,045 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:23,045 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:23,045 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:24,045 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:24,045 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:24,045 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:24,045 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:24,045 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:24,046 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:24,125 WARNING Engine.passfail] Alert: avg-rt>300ms for 10 sec
+[2026-12-07 15:13:24,126 WARNING Engine.passfail] Alert: avg-rt>300ms for 10 sec
+[2026-12-07 15:13:25,046 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:25,046 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:25,047 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:25,047 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:25,047 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:25,048 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:26,046 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:26,047 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:26,047 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:26,047 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:26,047 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:26,047 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:27,047 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:27,047 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:27,047 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:27,047 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:27,048 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:27,048 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:28,047 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:28,048 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:28,048 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:28,048 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:28,048 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:28,048 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:29,048 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:29,048 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:29,048 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:29,048 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:29,049 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:29,049 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:30,048 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:30,049 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:30,049 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:30,049 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:30,049 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:30,049 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:31,049 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:31,049 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:31,050 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:31,050 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:31,050 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:31,050 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:32,049 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:32,050 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:32,050 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:32,051 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:32,051 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:32,051 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:33,049 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:33,050 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:33,050 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:33,050 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:33,050 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:33,050 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:34,050 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:34,051 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:34,051 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:34,051 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:34,051 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:34,051 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:35,051 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:35,052 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:35,052 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:35,052 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:35,052 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:35,052 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:36,051 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:36,051 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:36,051 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:36,052 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:36,052 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:36,052 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:37,052 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:37,052 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:37,052 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:37,053 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:37,053 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:37,053 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:38,052 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:38,053 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:38,053 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:38,053 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:38,053 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:38,053 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:39,053 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:39,054 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:39,055 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:39,055 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:39,055 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:39,055 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:39,118 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 2s
+[2026-12-07 15:13:40,054 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:40,054 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:40,054 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:40,054 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:40,054 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:40,054 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:41,055 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:41,055 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:41,056 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:41,056 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:41,056 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:41,056 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:42,055 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:42,055 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:42,056 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:42,056 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:42,056 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:42,056 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:43,056 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:43,057 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:43,057 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:43,057 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:43,058 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:43,059 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:44,056 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:44,057 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:44,057 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:44,057 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:44,057 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:44,057 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:45,057 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:45,057 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:45,057 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:45,057 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:45,057 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:45,057 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:46,057 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:46,058 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:46,058 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:46,058 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:46,058 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:46,059 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:47,058 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:47,058 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:47,058 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:47,058 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:47,058 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:47,058 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:48,058 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:48,058 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:48,058 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:48,058 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:48,059 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:48,059 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:49,058 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:49,059 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:49,059 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:49,059 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:49,059 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:49,059 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:50,059 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:50,059 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:50,060 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:50,060 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:50,060 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:50,060 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:51,059 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:51,060 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:51,060 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:51,060 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:51,060 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:51,060 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:52,060 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:52,060 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:52,060 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:52,060 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:52,060 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:52,061 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:53,060 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:53,061 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\GRACEFUL-1
+[2026-12-07 15:13:53,062 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-t', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\modified_requests-1.jmx', '-j', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\jmeter-1.log', '-q', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\jmeter-bzt-1.properties', '-n', '-S', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\system-1.properties'] at C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance
+[2026-12-07 15:13:53,091 DEBUG Engine.local] Starting execution: jmeter/documentos, rest of available slots: 9223372036854775806
+[2026-12-07 15:13:53,092 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:53,092 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:53,092 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:53,092 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:53,092 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:54,061 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:54,061 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:54,061 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:54,061 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:55,061 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:55,061 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:55,061 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:55,062 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:56,062 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:56,062 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:56,062 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:56,062 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:57,062 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:57,062 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:57,062 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:57,062 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:58,062 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:58,062 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:58,062 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:58,063 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:59,062 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:59,062 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:13:59,062 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:13:59,063 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:00,062 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:00,063 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:00,063 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:00,063 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:01,063 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:01,063 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:01,063 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:01,064 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:02,064 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:02,064 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:02,065 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:02,065 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:03,064 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:03,064 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:03,064 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:03,064 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:04,065 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:04,065 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:04,065 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:04,065 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:05,065 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:05,065 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:05,065 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:05,065 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:06,065 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:06,066 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:06,066 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:06,066 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:07,070 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:07,070 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:07,071 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:07,071 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:08,071 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:08,071 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:08,072 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:08,072 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:09,071 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:09,071 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:09,071 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:09,071 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:10,072 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:10,072 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:10,073 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:10,073 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:11,072 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:11,073 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:11,073 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:11,073 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:12,073 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:12,073 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:12,073 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:12,073 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:13,074 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:13,074 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:13,075 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:13,075 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:14,074 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:14,074 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:14,075 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:14,075 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:15,074 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:15,075 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:15,075 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:15,075 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:16,075 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:16,075 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:16,075 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:16,076 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:17,076 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:17,076 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:17,076 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:17,077 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:18,076 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:18,076 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:18,076 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:18,076 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:19,077 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:19,077 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:19,077 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:19,077 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:20,077 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:20,077 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:20,077 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:20,078 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:21,078 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:21,078 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:21,078 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:21,078 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:22,079 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:22,079 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:22,080 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:22,080 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:23,079 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:23,079 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:23,079 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:23,080 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:24,079 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:24,080 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:24,080 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:24,080 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:25,080 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:25,080 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:25,080 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:25,081 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:26,080 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:26,080 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:26,080 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:26,080 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:27,081 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:27,081 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:27,081 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:27,081 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:28,082 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:28,082 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:28,083 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:28,083 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:29,082 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:29,082 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:29,082 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:29,083 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:30,082 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:30,082 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:30,083 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:30,083 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:31,083 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:31,083 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:31,083 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:31,083 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:32,083 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:32,083 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:32,083 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:32,083 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:33,083 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:33,084 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:33,084 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:33,084 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:34,084 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:34,084 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:34,084 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:34,084 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:35,084 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:35,084 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:35,084 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:35,085 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:36,085 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:36,085 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:36,086 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:36,086 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:37,085 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:37,085 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:37,085 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:37,086 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:38,085 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:38,085 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:38,086 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:38,086 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:39,086 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:39,086 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:39,086 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:39,086 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:40,087 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:40,087 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:40,087 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:40,087 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:41,087 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:41,087 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:41,087 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:41,087 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:42,087 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:42,088 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:42,088 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:42,089 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:43,088 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:43,089 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\GRACEFUL-2
+[2026-12-07 15:14:43,089 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-t', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\modified_requests-2.jmx', '-j', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\jmeter-2.log', '-q', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\jmeter-bzt-2.properties', '-n', '-S', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\system-2.properties'] at C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance
+[2026-12-07 15:14:43,118 DEBUG Engine.local] Starting execution: jmeter/estres_200, rest of available slots: 9223372036854775806
+[2026-12-07 15:14:43,119 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:43,119 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:43,119 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:44,088 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:44,088 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:45,096 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:45,096 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:46,096 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:46,096 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:47,096 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:47,096 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:48,097 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:48,097 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:49,097 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:49,097 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:50,098 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:50,099 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:51,098 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:51,099 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:52,099 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:52,099 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:53,099 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:53,099 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:54,100 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:54,100 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:55,100 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:55,101 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:56,101 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:56,101 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:57,101 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:57,101 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:58,102 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:58,102 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:14:59,102 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:14:59,102 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:00,102 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:00,103 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:01,103 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:01,103 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:02,104 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:02,104 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:03,104 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:03,105 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:04,105 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:04,105 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:05,105 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:05,105 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:06,105 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:06,106 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:07,106 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:07,106 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:08,106 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:08,107 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:09,107 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:09,107 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:10,108 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:10,108 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:11,108 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:11,108 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:12,109 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:12,109 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:13,109 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:13,110 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:14,110 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:14,110 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:15,110 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:15,110 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:16,110 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:16,111 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:17,111 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:17,111 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:18,112 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:18,112 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:19,112 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:19,113 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:20,112 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:20,113 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:21,113 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:21,114 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:22,114 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:22,114 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:23,114 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:23,114 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:24,115 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:24,115 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:25,115 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:25,115 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:26,115 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:26,116 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:27,116 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:27,116 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:28,117 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:28,127 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:29,117 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:29,118 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:30,117 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:30,118 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:31,118 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:31,119 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:32,119 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:32,119 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:33,120 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:33,120 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:34,120 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:34,120 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:35,121 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:35,121 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:36,121 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:36,122 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:36,200 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 3s
+[2026-12-07 15:15:37,122 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:37,122 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:38,122 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:38,123 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:39,123 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:39,123 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:40,124 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:40,124 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:41,124 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:41,124 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:42,124 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:42,124 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:43,124 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:43,124 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:44,125 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:44,125 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:45,125 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:45,126 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:46,126 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:46,126 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:47,127 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:47,127 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:48,127 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:48,127 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:49,128 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:49,128 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:50,129 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:50,129 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:51,129 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:51,129 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:52,129 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:52,130 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:53,130 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:53,131 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:54,132 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:54,132 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:55,725 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:55,725 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:56,726 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:56,727 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:57,727 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:57,728 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:58,031 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 4s
+[2026-12-07 15:15:58,728 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:58,728 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:15:59,729 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:15:59,730 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:00,730 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:00,730 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:00,898 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 5s
+[2026-12-07 15:16:01,730 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:01,731 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:02,731 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:02,732 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:03,732 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:03,733 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:04,733 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:04,733 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:05,733 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:05,734 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:06,734 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:06,735 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:07,735 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:07,735 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:08,735 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:08,736 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:10,025 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:10,027 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:12,486 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:12,487 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:13,487 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:13,487 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:14,979 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:14,979 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:15,979 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:15,980 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:16,983 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:16,988 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:17,983 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:17,994 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:18,224 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 6s
+[2026-12-07 15:16:18,983 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:18,983 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:19,984 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:19,991 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:21,524 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:21,524 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:22,546 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:22,546 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:24,104 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:24,104 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:26,153 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:26,153 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:27,740 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:27,741 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:28,967 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:28,968 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:30,385 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:30,386 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:32,125 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:32,125 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:33,299 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:33,299 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:33,492 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 7s
+[2026-12-07 15:16:34,487 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:34,487 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:35,489 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:35,489 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:36,773 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:36,775 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:37,800 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:37,800 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:38,804 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:38,805 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:39,090 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 8s
+[2026-12-07 15:16:39,874 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:39,875 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:40,875 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:40,875 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:41,972 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:41,973 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:42,973 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:42,973 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:43,974 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:43,975 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:44,974 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:44,975 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:46,084 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:46,085 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:47,300 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:47,300 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:48,301 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:48,302 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:49,302 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:49,302 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:50,303 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:50,303 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:51,303 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:51,303 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:16:52,305 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:16:52,306 DEBUG Engine] New artifact filename: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\GRACEFUL-3
+[2026-12-07 15:16:52,308 DEBUG root] Executing shell: ['C:\\Users\\oriss\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-t', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\modified_requests-3.jmx', '-j', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\jmeter-3.log', '-q', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\jmeter-bzt-3.properties', '-n', '-S', 'C:\\Users\\oriss\\Desktop\\Seg y Calidad en el Software\\Cuidarte-v2\\CodigoFuenteETB\\performance\\2026-12-07_15-12-25.078638\\system-3.properties'] at C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance
+[2026-12-07 15:16:52,356 DEBUG Engine.local] Starting execution: jmeter/documentos_9mb, rest of available slots: 9223372036854775806
+[2026-12-07 15:16:52,356 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-12-07 15:17:12,342 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 3s
+[2026-12-07 15:17:18,342 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 4s
+[2026-12-07 15:17:40,519 WARNING Engine] Please wait for graceful shutdown...
+[2026-12-07 15:17:40,520 DEBUG root] Leveled up log file verbosity
+[2026-12-07 15:17:40,520 INFO Engine] Shutting down...
+[2026-12-07 15:17:40,521 DEBUG Engine] Current stop reason: None
+[2026-12-07 15:17:40,524 DEBUG Engine.local] Shutdown jmeter/crud_simple
+[2026-12-07 15:17:40,524 DEBUG Engine.local] Shutdown jmeter/documentos
+[2026-12-07 15:17:40,524 DEBUG Engine.local] Shutdown jmeter/estres_200
+[2026-12-07 15:17:40,524 DEBUG Engine.local] Shutdown jmeter/documentos_9mb
+[2026-12-07 15:17:40,558 DEBUG Engine.console] No logger_handler or orig_stream was detected
+[2026-12-07 15:17:40,564 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\effective.yml
+[2026-12-07 15:17:40,614 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\effective.json
+[2026-12-07 15:17:40,616 INFO Engine] Post-processing...
+[2026-12-07 15:17:40,617 DEBUG Engine.local] Post-process jmeter/crud_simple
+[2026-12-07 15:17:40,617 DEBUG Engine] Add existing artifact (move=True): C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests.jmx
+[2026-12-07 15:17:40,618 DEBUG Engine] No need to copy C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests.jmx
+[2026-12-07 15:17:40,618 DEBUG Engine.local] Post-process jmeter/documentos
+[2026-12-07 15:17:40,619 DEBUG Engine] Add existing artifact (move=True): C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-1.jmx
+[2026-12-07 15:17:40,619 DEBUG Engine] No need to copy C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-1.jmx
+[2026-12-07 15:17:40,619 DEBUG Engine.local] Post-process jmeter/estres_200
+[2026-12-07 15:17:40,620 DEBUG Engine] Add existing artifact (move=True): C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-2.jmx
+[2026-12-07 15:17:40,620 DEBUG Engine] No need to copy C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-2.jmx
+[2026-12-07 15:17:40,622 DEBUG Engine.local] Post-process jmeter/documentos_9mb
+[2026-12-07 15:17:40,622 DEBUG Engine] Add existing artifact (move=True): C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-3.jmx
+[2026-12-07 15:17:40,623 DEBUG Engine] No need to copy C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\modified_requests-3.jmx
+[2026-12-07 15:17:40,626 DEBUG Engine.jmeter.JTLReader] Buffer len: 2; Known errors count: 0
+[2026-12-07 15:17:40,627 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667227, 2 in buffer
+[2026-12-07 15:17:40,632 DEBUG Engine.consolidator] Putting datapoint 1796667227 into 1796667452
+[2026-12-07 15:17:40,632 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667228, 1 in buffer
+[2026-12-07 15:17:40,635 DEBUG Engine.consolidator] Putting datapoint 1796667228 into 1796667452
+[2026-12-07 15:17:40,637 DEBUG Engine.jmeter.JTLReader] Buffer len: 2; Known errors count: 0
+[2026-12-07 15:17:40,637 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667276, 2 in buffer
+[2026-12-07 15:17:40,647 DEBUG Engine.consolidator] Putting datapoint 1796667276 into 1796667452
+[2026-12-07 15:17:40,647 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667277, 1 in buffer
+[2026-12-07 15:17:40,652 DEBUG Engine.consolidator] Putting datapoint 1796667277 into 1796667452
+[2026-12-07 15:17:40,653 DEBUG Engine.jmeter.JTLReader] Buffer len: 8; Known errors count: 0
+[2026-12-07 15:17:40,653 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667399, 8 in buffer
+[2026-12-07 15:17:40,658 DEBUG Engine.consolidator] Putting datapoint 1796667399 into 1796667452
+[2026-12-07 15:17:40,658 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667400, 7 in buffer
+[2026-12-07 15:17:40,661 DEBUG Engine.consolidator] Putting datapoint 1796667400 into 1796667452
+[2026-12-07 15:17:40,661 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667401, 6 in buffer
+[2026-12-07 15:17:40,664 DEBUG Engine.consolidator] Putting datapoint 1796667401 into 1796667452
+[2026-12-07 15:17:40,664 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667402, 5 in buffer
+[2026-12-07 15:17:40,668 DEBUG Engine.consolidator] Putting datapoint 1796667402 into 1796667452
+[2026-12-07 15:17:40,668 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667403, 4 in buffer
+[2026-12-07 15:17:40,672 DEBUG Engine.consolidator] Putting datapoint 1796667403 into 1796667452
+[2026-12-07 15:17:40,673 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667404, 3 in buffer
+[2026-12-07 15:17:40,676 DEBUG Engine.consolidator] Putting datapoint 1796667404 into 1796667452
+[2026-12-07 15:17:40,676 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667405, 2 in buffer
+[2026-12-07 15:17:40,680 DEBUG Engine.consolidator] Putting datapoint 1796667405 into 1796667452
+[2026-12-07 15:17:40,680 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667406, 1 in buffer
+[2026-12-07 15:17:40,681 DEBUG Engine.consolidator] Putting datapoint 1796667406 into 1796667452
+[2026-12-07 15:17:40,683 DEBUG Engine.jmeter.JTLReader] Buffer len: 4; Known errors count: 0
+[2026-12-07 15:17:40,683 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667454, 4 in buffer
+[2026-12-07 15:17:40,685 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667455, 3 in buffer
+[2026-12-07 15:17:40,691 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667456, 2 in buffer
+[2026-12-07 15:17:40,694 DEBUG Engine.jmeter.JTLReader] Aggregating: 1796667457, 1 in buffer
+[2026-12-07 15:17:40,698 DEBUG Engine.jmeter.JTLReader] Buffer len: 0; Known errors count: 0
+[2026-12-07 15:17:40,699 DEBUG Engine.jmeter.JTLReader] Buffer len: 0; Known errors count: 0
+[2026-12-07 15:17:40,700 DEBUG Engine.jmeter.JTLReader] Buffer len: 0; Known errors count: 0
+[2026-12-07 15:17:40,702 DEBUG Engine.jmeter.JTLReader] Buffer len: 0; Known errors count: 0
+[2026-12-07 15:17:40,702 DEBUG Engine.consolidator] Consolidator buffer[6]: dict_keys([1796667452, 1796667453, 1796667454, 1796667455, 1796667456, 1796667457])
+[2026-12-07 15:17:40,703 DEBUG Engine.consolidator] Merging into 1796667452
+[2026-12-07 15:17:40,703 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,707 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,709 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,710 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,712 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,713 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,714 DEBUG aggregator] Growing HDR from 5000.0 to 6000.0
+[2026-12-07 15:17:40,715 DEBUG aggregator] Growing HDR from 5000.0 to 6000.0
+[2026-12-07 15:17:40,715 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,716 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,717 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,718 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,719 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,720 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,721 DEBUG Engine.consolidator] Merging 1796667452
+[2026-12-07 15:17:40,918 DEBUG Engine.passfail] 1796667452 Failed: avg-rt>300ms for 264 sec: True
+[2026-12-07 15:17:40,919 DEBUG Engine.passfail] 1796667452 Failed: avg-rt>300ms for 264 sec: True
+[2026-12-07 15:17:40,919 DEBUG Engine.passfail] 1796667452 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:40,919 DEBUG Engine.passfail] 1796667452 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:40,919 DEBUG Engine.passfail] 1796667452 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-12-07 15:17:40,919 DEBUG Engine.passfail] 1796667452 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:40,919 DEBUG Engine.passfail] 1796667452 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:40,919 DEBUG Engine.consolidator] Processed datapoint: 1796667452/ConsolidatingAggregator@2255008511856
+[2026-12-07 15:17:40,919 DEBUG Engine.consolidator] Merging into 1796667453
+[2026-12-07 15:17:40,920 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-12-07 15:17:40,920 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi.jtl@2255008507824
+[2026-12-07 15:17:40,920 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-1.jtl@2255249630672
+[2026-12-07 15:17:40,920 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-2.jtl@2255249634192
+[2026-12-07 15:17:41,075 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,075 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,075 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,076 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,076 DEBUG Engine.passfail] 1796667453 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,076 DEBUG Engine.passfail] 1796667453 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,076 DEBUG Engine.passfail] 1796667453 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,078 DEBUG Engine.consolidator] Processed datapoint: 1796667453/ConsolidatingAggregator@2255008511856
+[2026-12-07 15:17:41,078 DEBUG Engine.consolidator] Merging into 1796667454
+[2026-12-07 15:17:41,079 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-12-07 15:17:41,079 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi.jtl@2255008507824
+[2026-12-07 15:17:41,079 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-1.jtl@2255249630672
+[2026-12-07 15:17:41,079 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-2.jtl@2255249634192
+[2026-12-07 15:17:41,254 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Crear_examen_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,254 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Crear_examen_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,257 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Crear_examen_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,257 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Crear_examen_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,260 DEBUG Engine.passfail] 1796667454 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,260 DEBUG Engine.passfail] No label Subir_documento_9mb in dict_keys(['Crear_examen_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,261 DEBUG Engine.passfail] 1796667454 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,261 DEBUG Engine.consolidator] Processed datapoint: 1796667454/ConsolidatingAggregator@2255008511856
+[2026-12-07 15:17:41,261 DEBUG Engine.consolidator] Merging into 1796667455
+[2026-12-07 15:17:41,261 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-12-07 15:17:41,261 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi.jtl@2255008507824
+[2026-12-07 15:17:41,261 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-1.jtl@2255249630672
+[2026-12-07 15:17:41,261 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-2.jtl@2255249634192
+[2026-12-07 15:17:41,416 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,416 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,416 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,416 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,416 DEBUG Engine.passfail] 1796667455 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,417 DEBUG Engine.passfail] 1796667455 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,417 DEBUG Engine.passfail] 1796667455 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,417 DEBUG Engine.consolidator] Processed datapoint: 1796667455/ConsolidatingAggregator@2255008511856
+[2026-12-07 15:17:41,417 DEBUG Engine.consolidator] Merging into 1796667456
+[2026-12-07 15:17:41,417 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-12-07 15:17:41,417 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi.jtl@2255008507824
+[2026-12-07 15:17:41,417 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-1.jtl@2255249630672
+[2026-12-07 15:17:41,417 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-2.jtl@2255249634192
+[2026-12-07 15:17:41,577 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Crear_examen_9mb', 'Descargar_documento_9mb', 'Subir_documento_9mb', ''])
+[2026-12-07 15:17:41,578 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Crear_examen_9mb', 'Descargar_documento_9mb', 'Subir_documento_9mb', ''])
+[2026-12-07 15:17:41,578 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Crear_examen_9mb', 'Descargar_documento_9mb', 'Subir_documento_9mb', ''])
+[2026-12-07 15:17:41,578 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Crear_examen_9mb', 'Descargar_documento_9mb', 'Subir_documento_9mb', ''])
+[2026-12-07 15:17:41,578 DEBUG Engine.passfail] 1796667456 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,578 DEBUG Engine.passfail] 1796667456 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,578 DEBUG Engine.passfail] 1796667456 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,578 DEBUG Engine.consolidator] Processed datapoint: 1796667456/ConsolidatingAggregator@2255008511856
+[2026-12-07 15:17:41,578 DEBUG Engine.consolidator] Merging into 1796667457
+[2026-12-07 15:17:41,579 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-12-07 15:17:41,579 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi.jtl@2255008507824
+[2026-12-07 15:17:41,579 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-1.jtl@2255249630672
+[2026-12-07 15:17:41,579 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\kpi-2.jtl@2255249634192
+[2026-12-07 15:17:41,733 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,733 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,733 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,734 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Crear_examen_9mb', 'Subir_documento_9mb', 'Descargar_documento_9mb', ''])
+[2026-12-07 15:17:41,734 DEBUG Engine.passfail] 1796667457 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,734 DEBUG Engine.passfail] 1796667457 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,734 DEBUG Engine.passfail] 1796667457 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-12-07 15:17:41,734 DEBUG Engine.consolidator] Processed datapoint: 1796667457/ConsolidatingAggregator@2255008511856
+[2026-12-07 15:17:41,734 INFO Engine.final-stats] Test duration: 0:04:38
+[2026-12-07 15:17:41,735 INFO Engine.final-stats] Samples count: 19152, 0.00% failures
+[2026-12-07 15:17:41,736 INFO Engine.final-stats] Average times: total 1.092, latency 1.089, connect 0.000
+[2026-12-07 15:17:41,740 INFO Engine.final-stats] Percentiles:
++---------------+---------------+
+| Percentile, % | Resp. Time, s |
++---------------+---------------+
+|           0.0 |         0.008 |
+|          50.0 |         0.725 |
+|          90.0 |          2.79 |
+|          95.0 |         3.302 |
+|          99.0 |         4.884 |
+|          99.9 |          5.76 |
+|         100.0 |         5.928 |
++---------------+---------------+
+[2026-12-07 15:17:41,742 INFO Engine.final-stats] Request label stats:
++-------------------------+--------+---------+--------+-------+
+| label                   | status |    succ | avg_rt | error |
++-------------------------+--------+---------+--------+-------+
+| CRUD_listar_examenes    |   OK   | 100.00% |  1.020 |       |
+| CRUD_listar_pacientes   |   OK   | 100.00% |  0.972 |       |
+| CRUD_tipos_examen       |   OK   | 100.00% |  0.549 |       |
+| Crear_examen            |   OK   | 100.00% |  0.145 |       |
+| Crear_examen_9mb        |   OK   | 100.00% |  0.342 |       |
+| Descargar_documento     |   OK   | 100.00% |  0.111 |       |
+| Descargar_documento_9mb |   OK   | 100.00% |  1.411 |       |
+| Estres_listar_pacientes |   OK   | 100.00% |  1.559 |       |
+| Login                   |   OK   | 100.00% |  0.876 |       |
+| Login_9mb               |   OK   | 100.00% |  0.252 |       |
+| Login_estres            |   OK   | 100.00% |  1.645 |       |
+| Subir_documento         |   OK   | 100.00% |  0.149 |       |
+| Subir_documento_9mb     |   OK   | 100.00% |  1.199 |       |
++-------------------------+--------+---------+--------+-------+
+[2026-12-07 15:17:41,745 DEBUG Engine.console] No logger_handler or orig_stream was detected
+[2026-12-07 15:17:41,745 INFO Engine.final-stats] Test duration: 0:04:38
+[2026-12-07 15:17:41,750 INFO Engine.final-stats] Samples count: 19152, 0.00% failures
+[2026-12-07 15:17:41,755 INFO Engine.final-stats] Average times: total 1.092, latency 1.089, connect 0.000
+[2026-12-07 15:17:41,767 INFO Engine.final-stats] Percentiles:
++---------------+---------------+
+| Percentile, % | Resp. Time, s |
++---------------+---------------+
+|           0.0 |         0.008 |
+|          50.0 |         0.725 |
+|          90.0 |          2.79 |
+|          95.0 |         3.302 |
+|          99.0 |         4.884 |
+|          99.9 |          5.76 |
+|         100.0 |         5.928 |
++---------------+---------------+
+[2026-12-07 15:17:41,770 INFO Engine.final-stats] Request label stats:
++-------------------------+--------+---------+--------+-------+
+| label                   | status |    succ | avg_rt | error |
++-------------------------+--------+---------+--------+-------+
+| CRUD_listar_examenes    |   OK   | 100.00% |  1.020 |       |
+| CRUD_listar_pacientes   |   OK   | 100.00% |  0.972 |       |
+| CRUD_tipos_examen       |   OK   | 100.00% |  0.549 |       |
+| Crear_examen            |   OK   | 100.00% |  0.145 |       |
+| Crear_examen_9mb        |   OK   | 100.00% |  0.342 |       |
+| Descargar_documento     |   OK   | 100.00% |  0.111 |       |
+| Descargar_documento_9mb |   OK   | 100.00% |  1.411 |       |
+| Estres_listar_pacientes |   OK   | 100.00% |  1.559 |       |
+| Login                   |   OK   | 100.00% |  0.876 |       |
+| Login_9mb               |   OK   | 100.00% |  0.252 |       |
+| Login_estres            |   OK   | 100.00% |  1.645 |       |
+| Subir_documento         |   OK   | 100.00% |  0.149 |       |
+| Subir_documento_9mb     |   OK   | 100.00% |  1.199 |       |
++-------------------------+--------+---------+--------+-------+
+[2026-12-07 15:17:41,772 INFO Engine.final-stats] Dumping final status as CSV: reports/resumen.csv
+[2026-12-07 15:17:42,387 WARNING Engine.passfail] Failed: avg-rt>300ms for 264 sec
+[2026-12-07 15:17:42,388 DEBUG Engine] post_process: Failed: avg-rt>300ms for 264 sec
+[2026-12-07 15:17:42,393 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\effective.yml
+[2026-12-07 15:17:42,449 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\effective.json
+[2026-12-07 15:17:42,451 WARNING root] Automated shutdown
+[2026-12-07 15:17:42,476 DEBUG root] AutomatedShutdown: Failed: avg-rt>300ms for 264 sec
+  File "C:\Users\oriss\AppData\Local\Programs\Python\Python313\Lib\site-packages\bzt\cli.py", line 283, in perform
+    self.engine.post_process()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\oriss\AppData\Local\Programs\Python\Python313\Lib\site-packages\bzt\engine\engine.py", line 370, in post_process
+    reraise(exc_info, exc_value)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\oriss\AppData\Local\Programs\Python\Python313\Lib\site-packages\bzt\utils.py", line 111, in reraise
+    raise exc
+  File "C:\Users\oriss\AppData\Local\Programs\Python\Python313\Lib\site-packages\bzt\engine\engine.py", line 356, in post_process
+    module.post_process()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\oriss\AppData\Local\Programs\Python\Python313\Lib\site-packages\bzt\modules\passfail.py", line 135, in post_process
+    processor.post_process()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\oriss\AppData\Local\Programs\Python\Python313\Lib\site-packages\bzt\modules\passfail.py", line 101, in post_process
+    raise AutomatedShutdown("%s" % crit)
+[2026-12-07 15:17:42,476 INFO root] Artifacts dir: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638
+[2026-12-07 15:17:42,477 WARNING root] Done performing with code: 3
+[2026-12-07 15:17:42,477 DEBUG root] Closing log handler: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\performance\2026-12-07_15-12-25.078638\bzt.log
