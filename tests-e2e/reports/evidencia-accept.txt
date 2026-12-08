@@ -1,0 +1,115 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-7.4.3, pluggy-1.7.0 -- C:\Users\oriss\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.7', 'Platform': 'Windows-11-10.0.26300-SP0', 'Packages': {'pytest': '7.4.3', 'pluggy': '1.7.0'}, 'Plugins': {'html': '4.1.1', 'metadata': '3.1.1'}, 'JAVA_HOME': 'C:\\Program Files\\Java\\jdk-21'}
+rootdir: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\tests-e2e
+plugins: html-4.1.1, metadata-3.1.1
+collecting ... collected 13 items / 11 deselected / 2 selected
+
+test_v2_regresion.py::test_cp20b_la_interfaz_admite_doc_y_ppt FAILED     [ 50%]
+test_v2_regresion.py::test_cp20j_la_interfaz_admite_jpg_y_png FAILED     [100%]
+
+================================== FAILURES ===================================
+___________________ test_cp20b_la_interfaz_admite_doc_y_ppt ___________________
+
+driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="1bff02db3554d54d486e109c71a13aca")>
+ctx = {'tipo': '37', 'token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c3VhcmlvSWQiOiIxIiwibm9tYnJlVXN1YXJpbyI6ImFkbWluIiwi...iwibm9tYnJlIjoiYWRtaW4ifV0sImlhdCI6MTc5NjY5NjgzMywiZXhwIjoxNzk2NzA0MDMzfQ.qlD05TPoKUe1wRvvIi_i8pxkpOcLzJmX2FaigMJEem8'}
+
+    @pytest.mark.xfail(
+        reason="DEF-06: el formulario solo admite PDF; RF-4.3 exige también DOC y PPT",
+        raises=AssertionError, strict=False,
+    )
+    def test_cp20b_la_interfaz_admite_doc_y_ppt(driver, ctx):
+        datos = paciente_con_examen(ctx)
+        entrar_como(driver, MEDICO)
+        abrir_edicion_de_examen(driver, datos["rut"])
+        aceptados = input_archivo(driver).get_attribute("accept") or ""
+>       assert ".doc" in aceptados and ".ppt" in aceptados, f"accept actual: {aceptados}"
+E       AssertionError: accept actual: application/pdf,.pdf
+E       assert ('.doc' in 'application/pdf,.pdf')
+
+test_v2_regresion.py:265: AssertionError
+___________________ test_cp20j_la_interfaz_admite_jpg_y_png ___________________
+
+driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="255a5a2cc225077f9548522e72a11a95")>
+ctx = {'tipo': '37', 'token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c3VhcmlvSWQiOiIxIiwibm9tYnJlVXN1YXJpbyI6ImFkbWluIiwi...iwibm9tYnJlIjoiYWRtaW4ifV0sImlhdCI6MTc5NjY5NjgzMywiZXhwIjoxNzk2NzA0MDMzfQ.qlD05TPoKUe1wRvvIi_i8pxkpOcLzJmX2FaigMJEem8'}
+
+    @pytest.mark.xfail(
+        reason="DEF-15 (regresión v2): se quitó JPG y PNG; RF-4.3 los exige",
+        raises=AssertionError, strict=False,
+    )
+    def test_cp20j_la_interfaz_admite_jpg_y_png(driver, ctx):
+        datos = paciente_con_examen(ctx)
+        entrar_como(driver, MEDICO)
+>       abrir_edicion_de_examen(driver, datos["rut"])
+
+test_v2_regresion.py:275: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+test_v2_regresion.py:155: in abrir_edicion_de_examen
+    esperar_texto(driver, "Información del Paciente", timeout=20)
+conftest.py:60: in esperar_texto
+    WebDriverWait(driver, timeout).until(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <selenium.webdriver.support.wait.WebDriverWait (session="255a5a2cc225077f9548522e72a11a95")>
+method = <function esperar_texto.<locals>.<lambda> at 0x0000024F215B0900>
+message = ''
+
+    def until(self, method: Callable[[WebDriver], Union[Literal[False], T]], message: str = "") -> T:
+        """Calls the method provided with the driver as an argument until the \
+        return value does not evaluate to ``False``.
+    
+        :param method: callable(WebDriver)
+        :param message: optional message for :exc:`TimeoutException`
+        :returns: the result of the last call to `method`
+        :raises: :exc:`selenium.common.exceptions.TimeoutException` if timeout occurs
+        """
+        screen = None
+        stacktrace = None
+    
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            time.sleep(self._poll)
+            if time.monotonic() > end_time:
+                break
+>       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message:
+
+C:\Users\oriss\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\wait.py:101: TimeoutException
+---------------------------- Captured stdout call -----------------------------
+BODY: Pacientes
+Exámenes Médicos
+medico
+Medico
+Gestión de Pacientes
+Busca un paciente por RUT para ver su información y exámenes médicos.
+Buscar por RUT
+Buscar
+Registrar Paciente
+Sistema de gestión de exámenes médicos. Administra pacientes, exámenes y resultados de manera eficiente y segura.
+Enlaces Rápidos
+Inicio
+Pacientes
+Exámenes
+Información
+Acerca de
+Ayuda
+Mi Cuenta
+Contacto
+contacto@cuidarteplus.cl
++56 9 1234 5678
+Santiago, Chile
+© 2026 cuidarteplus. Todos los derechos reservados.
+Política de Privacidad
+Términos de Uso
+=========================== short test summary info ===========================
+FAILED test_v2_regresion.py::test_cp20b_la_interfaz_admite_doc_y_ppt - Assert...
+FAILED test_v2_regresion.py::test_cp20j_la_interfaz_admite_jpg_y_png - seleni...
+====================== 2 failed, 11 deselected in 39.54s ======================

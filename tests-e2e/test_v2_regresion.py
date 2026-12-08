@@ -89,6 +89,10 @@ def entrar_como(driver, cred):
     WebDriverWait(driver, 15).until(EC.url_contains("/home"))
 
 
+class ErrorDePrueba(Exception):
+    """Falla del script, no del sistema. No cuenta como xfail."""
+
+
 def buscar_paciente(driver, rut):
     driver.get(f"{BASE_URL}/pacientes")
     xp_campo = "//input[@placeholder='Ej: 12.345.678-9']"
@@ -99,8 +103,9 @@ def buscar_paciente(driver, rut):
         print("URL:", driver.current_url)
         print("BODY:", driver.find_element(By.TAG_NAME, "body").text[:400])
         raise
-    solo_digitos = lambda s: re.sub(r"[^0-9Kk]", "", s or "")
-    for _ in range(8):
+    solo = lambda s: re.sub(r"[^0-9Kk]", "", s or "").upper()
+    valor = ""
+    for _ in range(6):
         campo = driver.find_element(By.XPATH, xp_campo)
         campo.click()
         campo.send_keys(Keys.CONTROL, "a")
@@ -108,11 +113,23 @@ def buscar_paciente(driver, rut):
         campo.send_keys(rut)
         time.sleep(0.7)
         valor = driver.find_element(By.XPATH, xp_campo).get_attribute("value")
-        if solo_digitos(valor) == solo_digitos(rut):
+        if solo(valor) == solo(rut):
+            break
+        # Plan B: escribir el valor como lo hace React (con el evento 'input')
+        driver.execute_script(
+            """const el = arguments[0];
+               const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
+               set.call(el, arguments[1]);
+               el.dispatchEvent(new Event('input', {bubbles: true}));""",
+            driver.find_element(By.XPATH, xp_campo), rut)
+        time.sleep(0.7)
+        valor = driver.find_element(By.XPATH, xp_campo).get_attribute("value")
+        if solo(valor) == solo(rut):
             break
         time.sleep(1)
     else:
-        raise AssertionError("El campo de búsqueda no retuvo el texto tras 8 intentos")
+        capturar(driver, "DIAG_campo_rut_no_retiene")
+        raise ErrorDePrueba(f"Campo RUT: esperado '{rut}', valor real '{valor}'")
     boton = WebDriverWait(driver, 10).until(
         EC.element_to_be_clickable((By.XPATH, "//button[normalize-space()='Buscar']"))
     )
@@ -152,8 +169,14 @@ def test_cp19f_medico_busca_un_paciente_registrado(driver, ctx):
 
 def test_cp19f_rut_inexistente_muestra_aviso(driver):
     entrar_como(driver, MEDICO)
-    buscar_paciente(driver, rut_nuevo())
-    esperar_texto(driver, "no se encuentra registrado", timeout=20)
+    rut = rut_nuevo()
+    buscar_paciente(driver, rut)
+    try:
+        esperar_texto(driver, "no se encuentra registrado", timeout=20)
+    except TimeoutException:
+        campo = driver.find_element(By.XPATH, "//input[@placeholder='Ej: 12.345.678-9']")
+        print("VALOR EN EL CAMPO:", repr(campo.get_attribute("value")), "| BUSCADO:", rut)
+        raise
     capturar(driver, "v2_cp19f_rut_inexistente")
 
 
@@ -198,7 +221,7 @@ def test_cp21a_desde_el_paciente_se_ven_sus_examenes(driver, ctx):
 def test_cp21b_examenes_no_permite_crear_sin_paciente(driver):
     entrar_como(driver, MEDICO)
     driver.get(f"{BASE_URL}/examenes")
-    esperar_texto(driver, "Gestión de Exámenes Médicos", timeout=20)
+    esperar_texto(driver, "Listar Exámenes", timeout=20)
     capturar(driver, "v2_cp21b_examenes_directo")
     assert not driver.find_elements(By.XPATH, "//button[@role='tab'][contains(., 'Nuevo Examen')]")
 

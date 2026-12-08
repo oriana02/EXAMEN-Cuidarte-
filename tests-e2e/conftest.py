@@ -2,6 +2,7 @@ import os
 import time
 import tempfile
 import pytest
+from selenium.common.exceptions import TimeoutException
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
@@ -55,8 +56,13 @@ def esperar(driver, localizador, timeout=15):
 
 
 def esperar_texto(driver, texto, timeout=15):
-    """Espera un texto visible en pantalla (por ejemplo, un toast de sonner)."""
-    return esperar(driver, (By.XPATH, f"//*[contains(text(), '{texto}')]"), timeout)
+    try:
+        WebDriverWait(driver, timeout).until(
+            lambda d: texto.lower() in d.find_element(By.TAG_NAME, "body").text.lower()
+        )
+    except TimeoutException:
+        print("BODY:", driver.find_element(By.TAG_NAME, "body").text[:600])
+        raise
 
 
 def capturar(driver, nombre):

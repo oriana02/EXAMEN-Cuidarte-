@@ -1,0 +1,40 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-7.4.3, pluggy-1.7.0 -- C:\Users\oriss\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.7', 'Platform': 'Windows-11-10.0.26300-SP0', 'Packages': {'pytest': '7.4.3', 'pluggy': '1.7.0'}, 'Plugins': {'html': '4.1.1', 'metadata': '3.1.1'}, 'JAVA_HOME': 'C:\\Program Files\\Java\\jdk-21'}
+rootdir: C:\Users\oriss\Desktop\Seg y Calidad en el Software\Cuidarte-v2\CodigoFuenteETB\tests-e2e
+plugins: html-4.1.1, metadata-3.1.1
+collecting ... collected 22 items
+
+test_acceso.py::test_paciente_no_accede_a_vistas_de_admin[/usuarios] PASSED [  4%]
+test_acceso.py::test_paciente_no_accede_a_vistas_de_admin[/auditoria] PASSED [  9%]
+test_acceso.py::test_admin_si_accede_a_usuarios PASSED                   [ 13%]
+test_acceso.py::test_paciente_no_abre_formulario_de_pacientes XFAIL      [ 18%]
+test_examenes.py::test_medico_crea_examen_con_documento PASSED           [ 22%]
+test_login.py::test_login_exitoso PASSED                                 [ 27%]
+test_login.py::test_login_fallido PASSED                                 [ 31%]
+test_registro.py::test_registro_paciente_y_acceso PASSED                 [ 36%]
+test_resultados.py::test_paciente_ve_y_descarga_su_examen PASSED         [ 40%]
+test_v2_regresion.py::test_cp19f_medico_busca_un_paciente_registrado PASSED [ 45%]
+test_v2_regresion.py::test_cp19f_rut_inexistente_muestra_aviso PASSED    [ 50%]
+test_v2_regresion.py::test_cp19c_el_backend_bloquea_la_busqueda_del_paciente PASSED [ 54%]
+test_v2_regresion.py::test_cp19h_el_paciente_no_ve_la_pantalla_de_gestion_de_pacientes XFAIL [ 59%]
+test_v2_regresion.py::test_cp21a_desde_el_paciente_se_ven_sus_examenes PASSED [ 63%]
+test_v2_regresion.py::test_cp21b_examenes_no_permite_crear_sin_paciente XFAIL [ 68%]
+test_v2_regresion.py::test_cp20_subir_un_pdf_desde_el_flujo_del_paciente PASSED [ 72%]
+test_v2_regresion.py::test_cp20f_subir_varios_pdf_a_la_vez PASSED        [ 77%]
+test_v2_regresion.py::test_cp20b_la_interfaz_admite_doc_y_ppt XFAIL      [ 81%]
+test_v2_regresion.py::test_cp20j_la_interfaz_admite_jpg_y_png XFAIL      [ 86%]
+test_v2_regresion.py::test_cp30_la_lista_de_examenes_muestra_la_cantidad_de_documentos PASSED [ 90%]
+test_v2_regresion.py::test_cp23_admin_eliminar_pide_confirmacion_y_cancelar_no_elimina PASSED [ 95%]
+test_v2_regresion.py::test_cp23_el_medico_puede_eliminar_un_examen XFAIL [100%]
+
+- Generated html report: file:///C:/Users/oriss/Desktop/Seg%20y%20Calidad%20en%20el%20Software/Cuidarte-v2/CodigoFuenteETB/tests-e2e/reports/e2e-v2.html -
+=========================== short test summary info ===========================
+XFAIL test_acceso.py::test_paciente_no_abre_formulario_de_pacientes - Posible defecto: /pacientes/nuevo solo exige autenticación en el router (RequireMedico existe pero no se usa)
+XFAIL test_v2_regresion.py::test_cp19h_el_paciente_no_ve_la_pantalla_de_gestion_de_pacientes - DEF-16: /pacientes no tiene guard de rol en el router (App.jsx sin cambios, RequireMedico sin usar); el paciente ve la pantalla de gestión y solo el backend lo frena
+XFAIL test_v2_regresion.py::test_cp21b_examenes_no_permite_crear_sin_paciente - DEF-11: /examenes sigue ofreciendo 'Nuevo Examen' sin pasar por un paciente (App.jsx y ExamenesList sin cambios)
+XFAIL test_v2_regresion.py::test_cp20b_la_interfaz_admite_doc_y_ppt - DEF-06: el formulario solo admite PDF; RF-4.3 exige también DOC y PPT
+XFAIL test_v2_regresion.py::test_cp20j_la_interfaz_admite_jpg_y_png - DEF-15 (regresión v2): se quitó JPG y PNG; RF-4.3 los exige
+XFAIL test_v2_regresion.py::test_cp23_el_medico_puede_eliminar_un_examen - DEF-08: el ícono Eliminar solo existe para admin; RF-3.3 lo asigna al médico
+================== 16 passed, 6 xfailed in 293.13s (0:04:53) ==================
